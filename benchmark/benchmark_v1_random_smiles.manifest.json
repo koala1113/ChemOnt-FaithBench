@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "max_tries": 100,
+  "rdkit": "2026.09.3",
+  "n": 992,
+  "same_as_canonical": 0
+}

@@ -1,0 +1,58 @@
+[project]
+name = "chemont-faithbench"
+version = "0.1.0"
+description = "LLM-based ClassyFire/ChemOnt annotation: reasoning faithfulness and tool augmentation"
+requires-python = ">=3.14"
+dependencies = [
+    "adjusttext>=1.4.0",
+    "lightgbm>=4.7.0",
+    "lxml>=6.1.2",
+    "marsilea>=0.8.2",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.4",
+    "openai>=2.54.0",
+    "pandas>=3.0.5",
+    "pyarrow>=25.0.1",
+    "pycirclize>=1.10.1",
+    "pydantic>=2.13.5",
+    "rdkit>=2026.3.6",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "lxml-stubs",
+    "nbconvert>=7.17.1",
+    "nbformat>=5.11.1",
+    "pandas-stubs",
+    "ruff>=0.16.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+# installed editable by `uv sync`, so these import from anywhere in the venv
+only-include = ["chem", "pipeline", "llm", "baselines", "eval", "paths.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+extend-include = ["*.ipynb"]
+extend-exclude = ["runs"]
+src = ["."]  # the project root: chem, pipeline, llm, baselines and paths sort as first-party
+
+[tool.ruff.lint]
+# ANN: every function must annotate its parameters and return type
+select = ["E", "F", "I", "UP", "B", "ANN"]
+ignore = ["ANN401"]  # allow typing.Any where genuinely needed
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["E402", "ANN"]  # notebooks: imports between cells; ad-hoc helpers
+
+[tool.ruff.format]
+quote-style = "double"

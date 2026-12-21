@@ -1,0 +1,31 @@
+mol_id,tier,class,smiles,detected,ok,notes
+BM0227,Known-human,Indoles and derivatives,Cc1c2ccncc2c(C)c2c1[nH]c1ccccc12,,True,"Fully aromatic pyridocarbazole. An aromatic [nH] is not an amine, so none of the 35 FGs is present."
+BM0260,Known-human,Phenylpropanoic acids,CC(Cc1ccc(C(C)C(=O)O)cc1)C(=O)O,carboxylic_acid,True,
+BM0437,Known-human,Benzofurans,O=C1OC2(OC=C(c3ccccc3)C2=O)c2ccccc21,"acetal, alkene, ketone, lactone",True,
+BM0232,Known-human,Naphthalenes,Nc1ccc2c(O)cc(S(=O)(=O)O)cc2c1,"phenol, primary_amine, sulfonyl_sulfinyl",True,
+BM0214,Known-human,Azoles,COc1ccc(-c2nc(C(=O)N3CCN(C)CC3)sc2-c2ccc(OC)cc2)cc1,"amide, ether, tertiary_amine",True,
+BM0486,Known-human,Flavonoids,O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,"ester, ether, phenol",True,
+BM0222,Known-human,Steroids and steroid derivatives,C[C@H](O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O[C@@H]5O[C@H](C(=O)O)[C@@H](O)[C@H](O)[C@H]5O)CC[C@]4(C)[C@H]3CC[C@]12C,"alcohol, carboxylic_acid, glycosidic_bond",True,
+BM0233,Known-human,Isoflavonoids,COc1ccc(-c2coc3cc(O)ccc3c2=O)cc1O,"ether, ketone, phenol",True,
+BM0787,Known-human,Piperidines,CCCN1CCC(c2cccc(S(C)(=O)=O)c2)CC1,"sulfonyl_sulfinyl, tertiary_amine",True,
+BM0911,Known-human,Organic sulfuric acids and derivatives,Nc1nc(N)c2nc(-c3ccc(OS(=O)(=O)O)cc3)c(N)nc2n1,"primary_amine, sulfate",True,
+BM0152,Named-NP,Anthracenes,CCC(C)[C@H](NC(=O)c1cc(O)c2c(c1)C(=O)c1cc(O)cc(O)c1C2=O)C(=O)OC,"amide, ester, phenol, quinone",True,
+BM0147,Named-NP,Isoflavonoids,CC(C)=CCc1c(O)cc2c(c1O)C(=O)[C@@]1(O)c3ccc(O)cc3O[C@H]1O2,"acetal, alcohol, alkene, ketone, phenol",True,
+BM0823,Named-NP,Benzofurans,COc1c(C(=O)c2ccc3c(c2)OCO3)oc2c1ccc1occc12,"acetal, ether, ketone",True,The methylenedioxy group (benzodioxole) counts as an acetal. The prompt should say so.
+BM0293,Named-NP,Sphingolipids,CCCCCCCCCCCCCCCCCCCC[C@@H](O)C(=O)N[C@@H](CO)[C@H](O)[C@H](O)CCCCCCCCCCC(C)C,"alcohol, amide",True,
+BM0156,Named-NP,Coumarins and derivatives,Cc1occc(=O)c1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1OC(C)(C)[C@H](O)COc1c2ccoc2cc2ccc(=O)oc12,"alcohol, ether, glycosidic_bond, ketone, lactone",True,The ketone is in the 4-pyranone and the lactone in the coumarin.
+BM0139,Named-NP,Flavonoids,COc1cc(-c2[o+]c3cc(O)cc(O[C@@H]4O[C@@H](CO)[C@@H](O)[C@H](O)[C@H]4O)c3cc2O)cc(OC)c1O,"alcohol, ether, glycosidic_bond, phenol",True,The pyrylium [o+] of the anthocyanin is not mistaken for an ether.
+BM0580,Named-NP,Pyridines and derivatives,COC(=O)c1ccc(CCCCCCCCCCc2ccc(C(=O)O)nc2)cn1,"carboxylic_acid, ester",True,
+BM0833,Named-NP,Isoflavonoids,COc1cc(O)c2c(=O)c(-c3ccc(O)c(C)c3O)coc2c1,"ether, ketone, phenol",True,
+BM0644,Named-NP,Organic sulfuric acids and derivatives,CCCCCCCCCCNS(=O)(=O)O,sulfonyl_sulfinyl,True,"The N-alkylsulfamic acid counts as sulfonyl_sulfinyl, not as a sulfate ester or a secondary amine."
+BM0586,Named-NP,Isoquinolines and derivatives,CC(=O)OCc1nccc2c1C(=O)C(O)=C(C)C2=O,"enol, ester, quinone",True,
+BM0344,Unnamed-NP,Organic sulfuric acids and derivatives,CCC[C@H](C)C[C@H](C)C[C@H](C)COS(=O)(=O)O,sulfate,True,
+BM0185,Unnamed-NP,Isoquinolines and derivatives,COc1cc2c(cc1O)[C@@H](Cc1ccc(Oc3cc(C=O)ccc3OC)cc1)N(C)CC2,"aldehyde, ether, phenol, tertiary_amine",True,
+BM0400,Unnamed-NP,Benzofurans,COc1cc(-c2cc(C(=O)O)cc3c2oc2cc(O)c(OC)cc23)ccc1O,"carboxylic_acid, ether, phenol",True,
+BM0739,Unnamed-NP,Flavonoids,COc1c(-c2ccc(O[C@@]3(O)C(=O)c4c(O)cc(O)cc4O[C@@]3(O)c3ccc(C)c(O)c3)c(O)c2CC=C(C)C)oc2cc(O)cc(O)c2c1=O,"alkene, ether, hemiacetal, ketone, phenol",True,A flavonoid with two hemiketals.
+BM0407,Unnamed-NP,Phenylpropanoic acids,C=C(C)CC[C@H](C=C(C)C)C[C@@]1(CC=C(C)C)C(=O)C2=C(O)[C@@H](C)[C@@H](C)OC2=C([C@@H](CC(=O)O)c2ccccc2)C1=O,"alkene, carboxylic_acid, enol, ether, ketone",True,
+BM0179,Unnamed-NP,Benzodioxoles,COc1cc2c(c3c1OCO3)-c1ccc(O)c(=O)cc1[C@@H](NC(C)=O)CC2,"acetal, amide, ether, ketone, phenol",True,The methylenedioxy group (benzodioxole) counts as an acetal. The prompt should say so.
+BM0808,Unnamed-NP,Prenol lipids,CCCc1cc(O)c(OC)c(OC)c1O,"ether, phenol",True,"The FGs are right, but the reference class Prenol lipids is suspect: the molecule is a propylphenol."
+BM0049,Unnamed-NP,Phenanthrenes and derivatives,CC1(C)CCC[C@@]2(C)[C@@H]3CC[C@@H]4C[C@@]3(CC[C@@H]12)C[C@]4(O)COC(=O)c1cc2c(c3c1c([N+](=O)[O-])cc1ccccc13)OCO2,"acetal, alcohol, ester, nitro",True,The methylenedioxy group (benzodioxole) counts as an acetal. The prompt should say so.
+BM0388,Unnamed-NP,Benzofurans,COc1c(O)ccc(-c2coc3cc(O)ccc23)c1OC,"ether, phenol",True,
+BM0403,Unnamed-NP,Naphthalenes,CC(=O)O[C@@H]1c2c(c3c(n2C#N)C(=O)c2c(O)cccc2C3=O)[C@H](O)[C@@H](OC(C)=O)[C@]1(C)OC(=O)C(C)C,"alcohol, ester, nitrile, phenol, quinone",True,

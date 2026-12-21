@@ -1,0 +1,14 @@
+mol_id,tier,class,flag,source,note
+BM0142,Named-NP,Diazanaphthalenes,label_suspect,class_rules_audit,"Quindoline has a quinoline ring with one nitrogen, not a diazanaphthalene. ClassyFire mislabels quindolines systematically."
+BM0211,Known-human,Benzofurans,label_suspect,class_rules_audit,"A sultone of the thymol blue type (-O-S(=O)2- in a five-membered ring), not a benzofuran."
+BM0353,Unnamed-NP,Steroids and steroid derivatives,label_error,class_rules_audit,"A coumarin/naphthofuran derivative, not a 6-6-6-5 steroid."
+BM0379,Unnamed-NP,Steroids and steroid derivatives,label_error,class_rules_audit,"A tanshinone-type diterpenoid quinone, not a 6-6-6-5 steroid."
+BM0410,Named-NP,Benzopyrans,label_error,class_rules_audit,"A cyclohexanone fused to a pyridine, plus a cyclopentane epoxide. It has neither a benzene nor a pyran ring."
+BM0439,Named-NP,Diazanaphthalenes,label_suspect,class_rules_audit,A quindoline/carboline derivative without a diazanaphthalene. ClassyFire mislabels quindolines systematically.
+BM0600,Unnamed-NP,Steroids and steroid derivatives,label_error,class_rules_audit,"An abietane-type diterpenoid quinone with three rings, not a 6-6-6-5 steroid."
+BM0725,Named-NP,Isoquinolines and derivatives,label_error,class_rules_audit,"A fully saturated decahydroquinolizinone (bridgehead N), with neither a benzene ring nor an isoquinoline skeleton."
+BM0807,Unnamed-NP,Diazanaphthalenes,label_suspect,class_rules_audit,A methylquindoline without a diazanaphthalene. ClassyFire mislabels quindolines systematically.
+BM0808,Unnamed-NP,Prenol lipids,label_suspect,fg_audit,"The FGs are right, but the reference class Prenol lipids is suspect: the molecule is a propylphenol."
+BM0813,Unnamed-NP,Naphthalenes,label_error,class_rules_audit,"A diterpenoid alkaloid with a fully saturated, bridged ring system and no benzene ring at all."
+BM0871,Unnamed-NP,Diazanaphthalenes,label_error,class_rules_audit,"An ergoline, without a diazanaphthalene."
+BM0955,Known-human,Imidazopyrimidines,label_suspect,class_rules_audit,"A pyrazolopyrimidine (two adjacent N in the five-membered ring), not an imidazopyrimidine (N in 1,3 positions)."

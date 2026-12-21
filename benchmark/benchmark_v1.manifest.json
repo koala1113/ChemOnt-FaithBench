@@ -1,0 +1,181 @@
+{
+  "seed": 42,
+  "per_class": 31,
+  "n": 992,
+  "inputs": {
+    "coconut_pool.parquet": "32f5dafc2c52ee213f7bb528ae2ee8c012730996d85df73f82ea1857bf0aab6b",
+    "hmdb_raw.parquet": "08bf69889cc0a27ab2cb383883dc3d0ad4a8bf153bf9b73fa13c9b5c84abba00"
+  },
+  "tier_counts": {
+    "Named-NP": 333,
+    "Known-human": 331,
+    "Unnamed-NP": 328
+  },
+  "complexity_counts": {
+    "Low": 332,
+    "High": 331,
+    "Medium": 329
+  },
+  "class_tier": {
+    "Anthracenes": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Azoles": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Benzene and substituted derivatives": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Benzodioxoles": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Benzofurans": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Benzopyrans": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Carboxylic acids and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Coumarins and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Diazanaphthalenes": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Fatty Acyls": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Flavonoids": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Glycerolipids": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Imidazopyrimidines": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Indoles and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Isoflavonoids": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Isoquinolines and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Linear 1,3-diarylpropanoids": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Naphthalenes": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Organic sulfuric acids and derivatives": {
+      "Known-human": 12,
+      "Named-NP": 11,
+      "Unnamed-NP": 8
+    },
+    "Organooxygen compounds": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Phenanthrenes and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Phenols": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Phenylpropanoic acids": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Piperidines": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Prenol lipids": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Pteridines and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Purine nucleosides": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Pyridines and derivatives": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    },
+    "Quinolines and derivatives": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Sphingolipids": {
+      "Known-human": 11,
+      "Named-NP": 10,
+      "Unnamed-NP": 10
+    },
+    "Steroids and steroid derivatives": {
+      "Known-human": 10,
+      "Named-NP": 11,
+      "Unnamed-NP": 10
+    },
+    "Stilbenes": {
+      "Known-human": 10,
+      "Named-NP": 10,
+      "Unnamed-NP": 11
+    }
+  }
+}

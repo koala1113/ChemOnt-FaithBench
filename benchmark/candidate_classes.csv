@@ -1,0 +1,372 @@
+superclass,class,Known-human,Named-NP,Unnamed-NP,xsrc_n,xsrc_agree,n_direct_parents,median_bertz,total,min_tier,ok_tiers,xsrc_status,eligible
+Benzenoids,Benzene and substituted derivatives,515,2737,986,539,0.955,116,700.0,4238,515,True,pass,True
+Organic acids and derivatives,Carboxylic acids and derivatives,243,5557,1372,280,0.868,66,887.0,7172,243,True,pass,True
+Lipids and lipid-like molecules,Steroids and steroid derivatives,177,5397,3834,187,0.947,79,970.0,9408,177,True,pass,True
+Lipids and lipid-like molecules,Fatty Acyls,164,3507,1525,180,0.911,39,522.0,5196,164,True,pass,True
+Organic oxygen compounds,Organooxygen compounds,161,5071,1839,180,0.894,72,614.0,7071,161,True,pass,True
+Lipids and lipid-like molecules,Glycerolipids,301,116,91,349,0.862,15,722.0,508,91,True,pass,True
+Organoheterocyclic compounds,Indoles and derivatives,79,1969,473,80,0.988,21,931.0,2521,79,True,pass,True
+Phenylpropanoids and polyketides,Flavonoids,70,4332,1534,71,0.986,47,1282.0,5936,70,True,pass,True
+Benzenoids,Phenols,68,1140,428,77,0.883,28,634.0,1636,68,True,pass,True
+Organoheterocyclic compounds,Quinolines and derivatives,65,968,307,65,1.0,31,895.0,1340,65,True,pass,True
+Lipids and lipid-like molecules,Prenol lipids,54,16577,10933,58,0.931,136,741.0,27564,54,True,pass,True
+Organoheterocyclic compounds,Pyridines and derivatives,54,443,89,59,0.915,25,572.0,586,54,True,pass,True
+Benzenoids,Naphthalenes,42,905,337,42,1.0,13,895.0,1284,42,True,pass,True
+Lipids and lipid-like molecules,Sphingolipids,47,162,37,47,1.0,5,772.0,246,37,True,pass,True
+Phenylpropanoids and polyketides,Coumarins and derivatives,37,939,559,37,1.0,21,918.0,1535,37,True,pass,True
+Benzenoids,Anthracenes,33,960,366,38,0.868,6,1034.0,1359,33,True,pass,True
+Organoheterocyclic compounds,Diazanaphthalenes,31,452,80,34,0.912,13,958.0,563,31,True,pass,True
+Phenylpropanoids and polyketides,Isoflavonoids,31,1602,417,35,0.886,29,1089.0,2050,31,True,pass,True
+Organoheterocyclic compounds,Imidazopyrimidines,57,72,29,58,0.983,5,651.0,158,29,True,pass,True
+Organoheterocyclic compounds,Benzopyrans,27,2496,887,28,0.964,19,977.0,3410,27,True,pass,True
+Phenylpropanoids and polyketides,Phenylpropanoic acids,24,47,21,28,0.857,1,475.0,92,21,True,pass,True
+Organoheterocyclic compounds,Azoles,40,203,20,47,0.851,29,828.0,263,20,True,pass,True
+Organoheterocyclic compounds,Piperidines,20,175,57,23,0.87,11,482.0,252,20,True,pass,True
+Phenylpropanoids and polyketides,Stilbenes,20,269,218,22,0.909,3,850.0,507,20,True,pass,True
+Organoheterocyclic compounds,Isoquinolines and derivatives,15,452,125,16,0.938,6,1024.0,592,15,True,pass,True
+Organoheterocyclic compounds,Pteridines and derivatives,15,50,26,15,1.0,7,805.0,91,15,True,pass,True
+Benzenoids,Phenanthrenes and derivatives,14,507,235,14,1.0,8,991.0,756,14,True,pass,True
+"Nucleosides, nucleotides, and analogues",Purine nucleosides,21,58,11,22,0.955,3,793.0,90,11,True,pass,True
+Organoheterocyclic compounds,Benzofurans,11,506,200,11,1.0,9,801.0,717,11,True,pass,True
+Organoheterocyclic compounds,Benzazepines,10,53,12,11,0.909,2,957.0,75,10,True,pass,True
+Organoheterocyclic compounds,Benzodioxoles,10,177,147,10,1.0,1,813.0,334,10,True,pass,True
+Phenylpropanoids and polyketides,"Linear 1,3-diarylpropanoids",10,187,88,10,1.0,4,783.0,285,10,True,pass,True
+Organoheterocyclic compounds,Diazinanes,28,80,9,29,0.966,9,875.0,117,9,True,pass,True
+Organic acids and derivatives,Organic sulfuric acids and derivatives,46,75,8,49,0.939,6,548.0,129,8,True,pass,True
+Benzenoids,Phenol ethers,27,470,177,34,0.794,2,676.0,674,27,True,fail,False
+Organic nitrogen compounds,Organonitrogen compounds,45,180,21,60,0.75,39,393.0,246,21,True,fail,False
+Organoheterocyclic compounds,Diazines,26,175,14,31,0.839,17,534.0,215,14,True,fail,False
+Organic acids and derivatives,Hydroxy acids and derivatives,9,410,91,20,0.45,4,439.0,510,9,True,fail,False
+Benzenoids,Fluorenes,7,95,14,7,1.0,1,932.0,116,7,False,unverified,False
+Benzenoids,Indanes,7,165,69,7,1.0,4,595.0,241,7,False,unverified,False
+Benzenoids,Pyrenes,7,12,7,7,1.0,2,2170.0,26,7,False,unverified,False
+Benzenoids,Tetralins,7,320,68,7,1.0,2,745.0,395,7,False,unverified,False
+Benzenoids,Phenol esters,6,59,79,6,1.0,1,553.0,144,6,False,unverified,False
+Organoheterocyclic compounds,Tetrahydroisoquinolines,6,85,42,6,1.0,3,723.0,133,6,False,unverified,False
+Organoheterocyclic compounds,Tetrapyrroles and derivatives,6,56,34,6,1.0,5,1868.0,96,6,False,unverified,False
+Alkaloids and derivatives,Morphinans,5,34,11,5,1.0,1,772.0,50,5,False,unverified,False
+Lipids and lipid-like molecules,Glycerophospholipids,235,35,5,235,1.0,25,910.0,275,5,False,pass,False
+Organohalogen compounds,Alkyl halides,6,50,5,11,0.545,5,238.0,61,5,False,fail,False
+Phenylpropanoids and polyketides,Tannins,5,440,357,7,0.714,3,1378.0,802,5,False,unverified,False
+Benzenoids,Dibenzocycloheptenes,4,27,12,4,1.0,1,1103.0,43,4,False,unverified,False
+Organic acids and derivatives,Keto acids and derivatives,4,48,7,4,1.0,5,257.0,59,4,False,unverified,False
+Organohalogen compounds,Vinyl halides,4,19,7,5,0.8,3,248.0,30,4,False,unverified,False
+Organoheterocyclic compounds,Azaspirodecane derivatives,4,165,44,4,1.0,1,739.0,213,4,False,unverified,False
+Organoheterocyclic compounds,Benzoxazines,12,60,4,12,1.0,4,855.0,76,4,False,pass,False
+Organoheterocyclic compounds,Coumarans,4,123,54,5,0.8,2,654.0,181,4,False,unverified,False
+Organoheterocyclic compounds,Isoindoles and derivatives,4,380,13,4,1.0,3,1016.0,397,4,False,unverified,False
+Organoheterocyclic compounds,Lactams,4,102,6,4,1.0,10,759.0,112,4,False,unverified,False
+Phenylpropanoids and polyketides,Depsides and depsidones,4,345,71,4,1.0,1,1004.0,420,4,False,unverified,False
+Phenylpropanoids and polyketides,Diarylheptanoids,4,352,169,5,0.8,4,1314.0,525,4,False,unverified,False
+"Lignans, neolignans and related compounds",Furanoid lignans,3,243,159,3,1.0,7,892.0,405,3,False,unverified,False
+Organoheterocyclic compounds,Benzodiazepines,10,54,3,10,1.0,6,738.0,67,3,False,pass,False
+Organoheterocyclic compounds,Benzoxazoles,3,28,4,4,0.75,2,885.0,35,3,False,unverified,False
+Organoheterocyclic compounds,Lactones,3,1267,509,3,1.0,4,575.0,1779,3,False,unverified,False
+Organoheterocyclic compounds,Pyrrolidines,3,187,59,4,0.75,8,492.0,249,3,False,unverified,False
+Organoheterocyclic compounds,Pyrrolopyrimidines,3,14,3,4,0.75,2,732.0,20,3,False,unverified,False
+Alkaloids and derivatives,Ergoline and derivatives,3,49,2,3,1.0,7,966.0,54,2,False,unverified,False
+Hydrocarbons,Saturated hydrocarbons,2,136,25,2,1.0,4,164.0,163,2,False,unverified,False
+"Lignans, neolignans and related compounds",Dibenzylbutane lignans,2,67,41,2,1.0,1,809.0,110,2,False,unverified,False
+"Lignans, neolignans and related compounds",Lignan glycosides,2,151,159,3,0.667,1,1202.0,312,2,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Imidazole ribonucleosides and ribonucleotides,2,4,2,3,0.667,2,674.0,8,2,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Purine nucleotides,8,47,2,9,0.889,10,1083.0,57,2,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Pyrimidine nucleosides,8,37,2,9,0.889,2,683.0,47,2,False,unverified,False
+Organic acids and derivatives,Organic phosphoric acids and derivatives,21,48,2,23,0.913,13,309.0,71,2,False,pass,False
+Organic acids and derivatives,Organic sulfonic acids and derivatives,6,8,2,8,0.75,2,212.0,16,2,False,unverified,False
+Organic acids and derivatives,Peptidomimetics,2,987,43,5,0.4,6,1202.0,1032,2,False,unverified,False
+Organoheterocyclic compounds,Dihydrofurans,2,604,180,5,0.4,3,540.0,786,2,False,unverified,False
+Organoheterocyclic compounds,Furans,2,205,66,2,1.0,5,561.0,273,2,False,unverified,False
+Organoheterocyclic compounds,Furofurans,2,234,72,2,1.0,2,731.0,308,2,False,unverified,False
+Organoheterocyclic compounds,Naphthopyrans,2,1126,288,2,1.0,3,1062.0,1416,2,False,unverified,False
+Organoheterocyclic compounds,Pyrans,2,792,149,3,0.667,4,515.0,943,2,False,unverified,False
+Organoheterocyclic compounds,Pyridopyrimidines,2,26,3,3,0.667,2,1247.0,31,2,False,unverified,False
+Organoheterocyclic compounds,Thiophenes,2,7,24,2,1.0,6,523.0,33,2,False,unverified,False
+Organosulfur compounds,Organic disulfides,2,15,9,2,1.0,2,69.0,26,2,False,unverified,False
+Organosulfur compounds,Thioethers,5,15,2,8,0.625,3,477.0,22,2,False,unverified,False
+Phenylpropanoids and polyketides,Anthracyclines,2,116,10,3,0.667,1,1452.0,128,2,False,unverified,False
+Phenylpropanoids and polyketides,Cinnamic acids and derivatives,2,607,514,2,1.0,2,1056.0,1123,2,False,unverified,False
+Phenylpropanoids and polyketides,Neoflavonoids,2,81,40,7,0.286,7,1182.0,123,2,False,unverified,False
+Alkaloids and derivatives,Amaryllidaceae alkaloids,1,127,35,1,1.0,9,717.0,163,1,False,unverified,False
+Alkaloids and derivatives,Aporphines,1,351,180,1,1.0,3,932.0,532,1,False,unverified,False
+Alkaloids and derivatives,Benzophenanthridine alkaloids,1,44,42,1,1.0,5,1170.0,87,1,False,unverified,False
+Alkaloids and derivatives,Ibogan-type alkaloids,1,76,14,1,1.0,1,1012.0,91,1,False,unverified,False
+Alkaloids and derivatives,Indolonaphthyridine alkaloids,1,43,37,1,1.0,1,1020.0,81,1,False,unverified,False
+Alkaloids and derivatives,Protoberberine alkaloids and derivatives,1,139,34,2,0.5,1,908.0,174,1,False,unverified,False
+Alkaloids and derivatives,Tropane alkaloids,1,73,22,1,1.0,2,461.0,96,1,False,unverified,False
+Benzenoids,Indenes and isoindenes,1,15,2,1,1.0,2,693.0,18,1,False,unverified,False
+Hydrocarbon derivatives,Tropones,1,69,16,1,1.0,2,797.0,86,1,False,unverified,False
+Hydrocarbons,Unsaturated hydrocarbons,1,75,33,1,1.0,11,230.0,109,1,False,unverified,False
+"Lignans, neolignans and related compounds",Aryltetralin lignans,1,76,71,1,1.0,2,928.0,148,1,False,unverified,False
+"Lignans, neolignans and related compounds",Lignan lactones,1,80,28,1,1.0,2,1005.0,109,1,False,unverified,False
+Lipids and lipid-like molecules,Saccharolipids,1,178,170,1,1.0,2,1053.0,349,1,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Flavin nucleotides,2,2,1,2,1.0,1,2158.0,5,1,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Pyrimidine nucleotides,4,19,1,4,1.0,8,1013.0,24,1,False,unverified,False
+Organoheterocyclic compounds,Azepanes,1,22,13,1,1.0,1,490.0,36,1,False,unverified,False
+Organoheterocyclic compounds,Azolidines,1,41,13,2,0.5,11,489.0,55,1,False,unverified,False
+Organoheterocyclic compounds,Azolines,1,22,2,1,1.0,4,635.0,25,1,False,unverified,False
+Organoheterocyclic compounds,Benzimidazoles,17,9,1,19,0.895,3,961.0,27,1,False,pass,False
+Organoheterocyclic compounds,Benzopyrazoles,4,3,1,4,1.0,1,753.0,8,1,False,unverified,False
+Organoheterocyclic compounds,Benzothiazines,9,17,1,9,1.0,2,742.0,27,1,False,unverified,False
+Organoheterocyclic compounds,Benzoxepines,1,120,35,1,1.0,2,804.0,156,1,False,unverified,False
+Organoheterocyclic compounds,Bi- and oligothiophenes,1,21,22,1,1.0,1,617.0,44,1,False,unverified,False
+Organoheterocyclic compounds,Dioxanes,1,151,35,1,1.0,3,485.0,187,1,False,unverified,False
+Organoheterocyclic compounds,Dioxolanes,1,18,9,1,1.0,2,378.0,28,1,False,unverified,False
+Organoheterocyclic compounds,Dioxolopyrans,1,3,2,1,1.0,1,741.0,6,1,False,unverified,False
+Organoheterocyclic compounds,Dithiolanes,1,7,4,1,1.0,3,133.0,12,1,False,unverified,False
+Organoheterocyclic compounds,Oxanes,1,285,80,1,1.0,1,508.0,366,1,False,unverified,False
+Organoheterocyclic compounds,Oxazinanes,5,19,1,7,0.714,4,491.0,25,1,False,unverified,False
+Organoheterocyclic compounds,Oxepanes,1,424,127,1,1.0,1,657.0,552,1,False,unverified,False
+Organoheterocyclic compounds,Phenanthrolines,1,57,18,1,1.0,1,1035.0,76,1,False,unverified,False
+Organoheterocyclic compounds,Pyrazolopyrimidines,1,2,1,1,1.0,3,753.0,4,1,False,unverified,False
+Organosulfur compounds,Sulfonyls,1,11,4,1,1.0,3,226.0,16,1,False,unverified,False
+Organosulfur compounds,Sulfoxides,1,12,5,1,1.0,1,125.0,18,1,False,unverified,False
+Organosulfur compounds,Thioacetals,1,2,1,1,1.0,3,160.0,4,1,False,unverified,False
+Phenylpropanoids and polyketides,Homoisoflavonoids,1,51,48,1,1.0,4,829.0,100,1,False,unverified,False
+Phenylpropanoids and polyketides,Isocoumarins and derivatives,1,179,11,1,1.0,1,716.0,191,1,False,unverified,False
+Phenylpropanoids and polyketides,Tetracyclines,1,21,5,1,1.0,1,1248.0,27,1,False,unverified,False
+Alkaloids and derivatives,1-azafluoranthenes,0,6,0,0,,1,958.0,6,0,False,unverified,False
+Alkaloids and derivatives,1-azaoxoaporphines,0,5,0,0,,1,871.0,5,0,False,unverified,False
+Alkaloids and derivatives,"6,6a-secoaporphines",0,19,9,0,,1,951.0,28,0,False,unverified,False
+Alkaloids and derivatives,"6,7-benzomorphans",3,0,0,3,1.0,2,622.0,3,0,False,unverified,False
+Alkaloids and derivatives,9b-azaphenalenes,0,4,5,0,,1,297.0,9,0,False,unverified,False
+Alkaloids and derivatives,Acutumine and related alkaloids,0,8,0,0,,1,759.0,8,0,False,unverified,False
+Alkaloids and derivatives,Ajmaline-sarpagine alkaloids,0,48,0,0,,1,839.0,48,0,False,unverified,False
+Alkaloids and derivatives,Akageran and related alkaloids,0,1,3,0,,1,1135.0,4,0,False,unverified,False
+Alkaloids and derivatives,Akuammilan and related alkaloids,0,3,6,0,,1,843.0,9,0,False,unverified,False
+Alkaloids and derivatives,Allocolchicine alkaloids,0,3,0,0,,1,953.0,3,0,False,unverified,False
+Alkaloids and derivatives,Anatoxins,0,1,0,0,,1,272.0,1,0,False,unverified,False
+Alkaloids and derivatives,Androcymbine alkaloids,0,3,0,0,,1,872.0,3,0,False,unverified,False
+Alkaloids and derivatives,Aristolactams,0,48,9,0,,1,978.0,57,0,False,unverified,False
+Alkaloids and derivatives,Aspidofractine alkaloids,0,89,39,0,,1,1024.0,128,0,False,unverified,False
+Alkaloids and derivatives,Aspidospermatan-type alkaloids,0,76,37,0,,1,925.0,113,0,False,unverified,False
+Alkaloids and derivatives,Azahomoaporphines,0,0,1,0,,1,813.0,1,0,False,unverified,False
+Alkaloids and derivatives,Betalains,0,5,1,0,,1,1618.0,6,0,False,unverified,False
+Alkaloids and derivatives,Camptothecins,0,4,7,0,,1,1342.0,11,0,False,unverified,False
+Alkaloids and derivatives,Cephalotaxus alkaloids,0,32,8,0,,1,1117.0,40,0,False,unverified,False
+Alkaloids and derivatives,Cinchona alkaloids,1,3,0,1,1.0,1,705.0,4,0,False,unverified,False
+Alkaloids and derivatives,Corynanthean-type alkaloids,0,61,28,2,0.0,1,973.0,89,0,False,unverified,False
+Alkaloids and derivatives,Cularin alkaloids and derivatives,0,21,2,0,,1,802.0,23,0,False,unverified,False
+Alkaloids and derivatives,Cytochalasans,0,164,3,0,,5,999.0,167,0,False,unverified,False
+Alkaloids and derivatives,Daphniphylline-type alkaloids,0,14,2,0,,1,894.0,16,0,False,unverified,False
+Alkaloids and derivatives,Eburnan-type alkaloids,0,25,6,0,,1,824.0,31,0,False,unverified,False
+Alkaloids and derivatives,Emetine alkaloids,0,7,6,0,,1,1080.0,13,0,False,unverified,False
+Alkaloids and derivatives,Ervatamia alkaloids,0,1,0,0,,1,871.0,1,0,False,unverified,False
+Alkaloids and derivatives,Erythrina alkaloids,0,76,42,0,,2,711.0,118,0,False,unverified,False
+Alkaloids and derivatives,Gelsemium alkaloids,0,16,23,0,,1,837.0,39,0,False,unverified,False
+Alkaloids and derivatives,Harmala alkaloids,0,297,43,0,,1,967.0,340,0,False,unverified,False
+Alkaloids and derivatives,Hasubanan alkaloids,0,45,5,0,,1,883.0,50,0,False,unverified,False
+Alkaloids and derivatives,Histrionicotoxins,0,4,4,0,,1,414.0,8,0,False,unverified,False
+Alkaloids and derivatives,Homoaporphines,0,12,2,0,,1,916.0,14,0,False,unverified,False
+Alkaloids and derivatives,Homoproaporphines,0,0,1,0,,1,810.0,1,0,False,unverified,False
+Alkaloids and derivatives,Isoaporphines,0,11,2,0,,1,996.0,13,0,False,unverified,False
+Alkaloids and derivatives,Loline alkaloids and derivatives,0,6,1,0,,1,242.0,7,0,False,unverified,False
+Alkaloids and derivatives,Lumicolchicine alkaloids,0,1,4,0,,1,905.0,5,0,False,unverified,False
+Alkaloids and derivatives,Lupin alkaloids,0,114,34,0,,8,470.0,148,0,False,unverified,False
+Alkaloids and derivatives,Macroline alkaloids,0,61,25,0,,1,918.0,86,0,False,unverified,False
+Alkaloids and derivatives,Melodinus alkaloids,0,5,7,0,,1,926.0,12,0,False,unverified,False
+Alkaloids and derivatives,Oxaergolines,0,1,0,0,,1,717.0,1,0,False,unverified,False
+Alkaloids and derivatives,Pavine alkaloids,0,21,3,0,,1,848.0,24,0,False,unverified,False
+Alkaloids and derivatives,Phenethylisoquinoline alkaloids,0,5,0,0,,1,790.0,5,0,False,unverified,False
+Alkaloids and derivatives,Phthalide isoquinolines,0,9,3,0,,1,964.0,12,0,False,unverified,False
+Alkaloids and derivatives,Pleiocarpaman alkaloids,0,7,11,0,,1,1803.0,18,0,False,unverified,False
+Alkaloids and derivatives,Plumeran-type alkaloids,0,27,5,0,,1,921.0,32,0,False,unverified,False
+Alkaloids and derivatives,Proaporphines,0,18,8,0,,1,739.0,26,0,False,unverified,False
+Alkaloids and derivatives,Protopine alkaloids,0,21,4,0,,1,955.0,25,0,False,unverified,False
+Alkaloids and derivatives,"Pumiliotoxins, homopumiliotoxins, and allopumiliotoxins",0,2,2,0,,1,402.0,4,0,False,unverified,False
+Alkaloids and derivatives,Quebrachamine alkaloids,0,13,2,0,,1,770.0,15,0,False,unverified,False
+Alkaloids and derivatives,Rhazinilam alkaloids,0,4,2,0,,1,760.0,6,0,False,unverified,False
+Alkaloids and derivatives,Rhoeadine alkaloids,0,12,2,0,,1,930.0,14,0,False,unverified,False
+Alkaloids and derivatives,Schizozygine alkaloids,0,6,1,0,,1,838.0,7,0,False,unverified,False
+Alkaloids and derivatives,Stemona alkaloids,0,28,14,0,,6,675.0,42,0,False,unverified,False
+Alkaloids and derivatives,Strychnos alkaloids,0,95,85,0,,1,877.0,180,0,False,unverified,False
+Alkaloids and derivatives,Tacaman alkaloids,0,3,0,0,,1,809.0,3,0,False,unverified,False
+Alkaloids and derivatives,Vallesaman alkaloids,0,4,2,0,,1,876.0,6,0,False,unverified,False
+Alkaloids and derivatives,Vinca alkaloids,0,2,1,0,,1,2202.0,3,0,False,unverified,False
+Alkaloids and derivatives,Vincosan alkaloids,0,0,1,0,,1,851.0,1,0,False,unverified,False
+Alkaloids and derivatives,Vobasan alkaloids,0,20,4,0,,1,1030.0,24,0,False,unverified,False
+Alkaloids and derivatives,Yohimbine alkaloids,0,13,6,0,,1,930.0,19,0,False,unverified,False
+Alkaloids and derivatives,Yuzurimine-type alkaloids,0,6,1,0,,1,854.0,7,0,False,unverified,False
+Allenes,Acyclic allenes,0,0,3,0,,1,282.0,3,0,False,unverified,False
+Benzenoids,"1-hydroxylamino, 2-unsubstituted benzenoids",0,1,0,0,,1,710.0,1,0,False,unverified,False
+Benzenoids,Acenaphthylenes,1,1,0,1,1.0,1,1485.0,2,0,False,unverified,False
+Benzenoids,Naphthacenes,0,213,14,0,,2,1550.0,227,0,False,unverified,False
+Benzenoids,Pentacenequinones,0,1,0,0,,1,1696.0,1,0,False,unverified,False
+Benzenoids,Perylenequinones,0,41,10,0,,1,2017.0,51,0,False,unverified,False
+Benzenoids,Phenalanes,0,7,1,0,,1,1033.0,8,0,False,unverified,False
+Benzenoids,Phenalenes,0,19,10,0,,1,1017.0,29,0,False,unverified,False
+Benzenoids,Thiophenols,0,2,1,2,0.0,1,485.0,3,0,False,unverified,False
+Benzenoids,Triphenyl compounds,2,3,0,2,1.0,1,741.0,5,0,False,unverified,False
+Hydrocarbons,Polycyclic hydrocarbons,0,62,27,0,,1,325.0,89,0,False,unverified,False
+"Lignans, neolignans and related compounds",Arylnaphthalene lignans,0,102,43,0,,1,1214.0,145,0,False,unverified,False
+"Lignans, neolignans and related compounds",Coumarinolignans,0,23,10,0,,1,1126.0,33,0,False,unverified,False
+"Lignans, neolignans and related compounds",Cyclobutane lignans,0,10,3,0,,1,1339.0,13,0,False,unverified,False
+"Lignans, neolignans and related compounds",Dibenzocyclooctadiene lignans,0,2,1,0,,1,937.0,3,0,False,unverified,False
+"Lignans, neolignans and related compounds",Flavonolignans,0,14,4,0,,1,1449.0,18,0,False,unverified,False
+"Lignans, neolignans and related compounds",Stilbenolignans,0,4,4,0,,1,1494.0,8,0,False,unverified,False
+Lipids and lipid-like molecules,Endocannabinoids,0,3,8,0,,1,452.0,11,0,False,unverified,False
+Lipids and lipid-like molecules,Glycerophosphonolipids,0,1,1,0,,1,523.0,2,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",5'-deoxyribonucleosides,3,25,0,4,0.75,3,721.0,28,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Glycinamide ribonucleotides,0,2,0,0,,1,373.0,2,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Nucleoside and nucleotide analogues,1,5,0,1,1.0,2,773.0,6,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues","Pyrazolo[3,4-d]pyrimidine glycosides",1,0,0,1,1.0,1,653.0,1,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Pyridine nucleotides,0,2,1,3,0.0,2,1627.0,3,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Pyrrolopyrimidine nucleosides and nucleotides,0,11,0,0,,1,732.0,11,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Ribonucleoside 3'-phosphates,0,6,0,0,,1,1120.0,6,0,False,unverified,False
+"Nucleosides, nucleotides, and analogues",Triazole ribonucleosides and ribonucleotides,1,0,0,1,1.0,1,422.0,1,0,False,unverified,False
+"Organic 1,3-dipolar compounds","Allyl-type 1,3-dipolar organic compounds",3,14,0,3,1.0,3,280.0,17,0,False,unverified,False
+"Organic 1,3-dipolar compounds","Propargyl-type 1,3-dipolar organic compounds",0,1,1,0,,2,380.0,2,0,False,unverified,False
+Organic Polymers,Polypeptides,0,323,51,22,0.0,1,1283.0,374,0,False,fail,False
+Organic Polymers,Polystyrenes,0,1,0,0,,1,742.0,1,0,False,unverified,False
+Organic acids and derivatives,Borinic acid derivatives,0,1,0,0,,1,124.0,1,0,False,unverified,False
+Organic acids and derivatives,Carboximidic acids and derivatives,0,15,4,0,,1,860.0,19,0,False,unverified,False
+Organic acids and derivatives,Dithiocarbamic acids and derivatives,0,0,1,0,,1,134.0,1,0,False,unverified,False
+Organic acids and derivatives,Organic carbonic acids and derivatives,2,12,0,2,1.0,4,329.0,14,0,False,unverified,False
+Organic acids and derivatives,Organic dithiophosphoric acids and derivatives,5,0,0,5,1.0,1,191.0,5,0,False,unverified,False
+Organic acids and derivatives,Organic phosphonic acids and derivatives,7,9,0,8,0.875,3,213.0,16,0,False,unverified,False
+Organic acids and derivatives,Organic thiophosphoric acids and derivatives,6,1,0,6,1.0,4,437.0,7,0,False,unverified,False
+Organic acids and derivatives,Organic thiosulfuric acids and derivatives,0,3,0,0,,1,157.0,3,0,False,unverified,False
+Organic acids and derivatives,Orthocarboxylic acid derivatives,0,8,3,0,,2,1136.0,11,0,False,unverified,False
+Organic acids and derivatives,Sulfamic acid derivatives,1,0,0,1,1.0,1,206.0,1,0,False,unverified,False
+Organic acids and derivatives,Sulfinic acids and derivatives,0,1,0,0,,1,171.0,1,0,False,unverified,False
+Organic acids and derivatives,Thiohydroximic acids and derivatives,0,2,0,0,,1,407.0,2,0,False,unverified,False
+Organic acids and derivatives,Vinylogous acids,0,38,16,0,,1,805.0,54,0,False,unverified,False
+Organic acids and derivatives,Vinylogous amides,0,10,0,0,,1,815.0,10,0,False,unverified,False
+Organic acids and derivatives,Vinylogous esters,0,18,5,0,,1,477.0,23,0,False,unverified,False
+Organic acids and derivatives,Vinylogous thioesters,0,2,1,0,,1,366.0,3,0,False,unverified,False
+Organic oxygen compounds,Organic hydroperoxides,0,3,3,0,,2,340.0,6,0,False,unverified,False
+Organic oxygen compounds,Organic oxides,0,4,2,0,,1,395.0,6,0,False,unverified,False
+Organic oxygen compounds,Organic oxoanionic compounds,0,13,1,1,0.0,4,345.0,14,0,False,unverified,False
+Organic oxygen compounds,Organic oxoazanium compounds,0,1,0,0,,1,492.0,1,0,False,unverified,False
+Organic salts,Organic metal salts,0,2,0,0,,2,27.0,2,0,False,unverified,False
+Organohalogen compounds,Acyl halides,3,0,0,3,1.0,1,180.0,3,0,False,unverified,False
+Organohalogen compounds,Aryl halides,0,9,1,0,,3,735.0,10,0,False,unverified,False
+Organohalogen compounds,Halohydrins,0,33,9,0,,3,263.0,42,0,False,unverified,False
+Organohalogen compounds,Organobromides,0,9,0,0,,1,101.0,9,0,False,unverified,False
+Organohalogen compounds,Sulfonyl halides,0,1,0,0,,1,289.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Azacyclic compounds,0,2,2,0,,2,125.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Azaphilones,0,176,8,0,,1,900.0,184,0,False,unverified,False
+Organoheterocyclic compounds,Azepines,0,26,18,0,,1,829.0,44,0,False,unverified,False
+Organoheterocyclic compounds,Azetidines,0,4,0,0,,1,288.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Azobenzenes,0,1,1,0,,1,1114.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Benzisoxazoles,0,1,0,0,,1,440.0,1,0,False,unverified,False
+Organoheterocyclic compounds,"Benzo-1,2,3-triazines",1,0,0,1,1.0,1,683.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Benzocycloheptapyridines,2,1,0,2,1.0,1,897.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Benzodioxanes,0,50,53,1,0.0,3,1111.0,103,0,False,unverified,False
+Organoheterocyclic compounds,Benzodioxins,0,65,8,0,,3,1749.0,73,0,False,unverified,False
+Organoheterocyclic compounds,Benzodithiins,0,6,0,0,,1,1009.0,6,0,False,unverified,False
+Organoheterocyclic compounds,Benzothiadiazoles,0,1,0,0,,1,452.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Benzothiazepines,2,0,0,2,1.0,1,764.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Benzothiazoles,10,9,0,10,1.0,1,482.0,19,0,False,pass,False
+Organoheterocyclic compounds,Benzothiepins,2,1,0,2,1.0,2,712.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Benzothiophenes,2,0,0,2,1.0,2,455.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Benzoxadiazoles,1,0,0,2,0.5,1,917.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Benzoxathioles,0,1,0,0,,1,446.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Benzoxazepines,0,0,1,0,,1,826.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Biotin and derivatives,1,1,0,2,0.5,1,394.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Cycloheptafurans,0,40,14,0,,1,654.0,54,0,False,unverified,False
+Organoheterocyclic compounds,Cycloheptapyrans,0,12,2,0,,1,510.0,14,0,False,unverified,False
+Organoheterocyclic compounds,Cycloheptathiophenes,1,0,0,1,1.0,1,685.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Diazaspirononane derivatives,0,0,2,0,,1,685.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Diazepines,0,1,0,0,,1,242.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Dibenzazecins,0,1,3,0,,1,826.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Dihydroisoquinolines,0,15,3,0,,1,503.0,18,0,False,unverified,False
+Organoheterocyclic compounds,Dihydrothiophenes,0,3,0,0,,1,352.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Dioxaborolanes,0,1,0,0,,1,163.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Dioxepanes,0,69,26,0,,2,671.0,95,0,False,unverified,False
+Organoheterocyclic compounds,Dioxoles,0,0,2,0,,1,319.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Dithiins,0,2,10,0,,1,510.0,12,0,False,unverified,False
+Organoheterocyclic compounds,Dithioles,1,0,0,1,1.0,1,182.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Epoxides,0,49,31,0,,4,400.0,80,0,False,unverified,False
+Organoheterocyclic compounds,Epoxypiperidines,0,5,0,0,,1,356.0,5,0,False,unverified,False
+Organoheterocyclic compounds,Furopyrans,0,261,66,0,,1,829.0,327,0,False,unverified,False
+Organoheterocyclic compounds,Furopyridines,0,9,9,0,,2,827.0,18,0,False,unverified,False
+Organoheterocyclic compounds,Furopyrroles,0,8,2,0,,1,659.0,10,0,False,unverified,False
+Organoheterocyclic compounds,Heteroaromatic compounds,0,14,7,0,,1,319.0,21,0,False,unverified,False
+Organoheterocyclic compounds,"Imidazo[1,2-a]pyridines",0,1,1,0,,1,523.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Imidazodiazepines,1,2,0,1,1.0,1,523.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Imidazopiperidines,0,1,0,0,,1,468.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Imidazopyrazines,1,2,0,1,1.0,1,1377.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Imidazopyridines,0,3,0,2,0.0,1,680.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Imidazothiazoles,1,0,0,1,1.0,1,361.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Imidolactams,0,2,1,0,,1,556.0,3,0,False,unverified,False
+Organoheterocyclic compounds,Indolizidines,0,40,15,0,,1,408.0,55,0,False,unverified,False
+Organoheterocyclic compounds,Isobenzofurans,0,0,1,0,,1,962.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Isocoumarans,0,102,17,0,,3,558.0,119,0,False,unverified,False
+Organoheterocyclic compounds,Isothiochromanes,0,5,2,0,,1,590.0,7,0,False,unverified,False
+Organoheterocyclic compounds,Metalloheterocyclic compounds,0,1,0,0,,1,210.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Naphthofurans,0,512,314,0,,4,755.0,826,0,False,unverified,False
+Organoheterocyclic compounds,Naphthothiazoles,0,2,0,0,,1,2052.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Oxacyclic compounds,0,2,2,0,,1,375.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Oxathiolanes,0,1,0,0,,1,213.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Oxazaphosphinanes,1,0,0,1,1.0,1,263.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Oxazepines,0,12,4,1,0.0,2,565.0,16,0,False,unverified,False
+Organoheterocyclic compounds,Oxetanes,0,2,2,0,,1,436.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Oxocins,0,189,55,0,,1,601.0,244,0,False,unverified,False
+Organoheterocyclic compounds,Piperazinoazepines,0,1,0,0,,1,961.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Piperazinopiperidines,0,4,0,1,0.0,1,510.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Pyranodioxins,0,25,4,0,,1,852.0,29,0,False,unverified,False
+Organoheterocyclic compounds,Pyranopyridines,0,36,8,0,,1,681.0,44,0,False,unverified,False
+Organoheterocyclic compounds,Pyrazolopyridines,1,0,0,1,1.0,1,996.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Pyridodiazepines,0,0,1,0,,1,1130.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Pyridopyrazines,0,0,1,0,,1,482.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Pyrimidodiazepines,0,31,0,0,,1,1148.0,31,0,False,unverified,False
+Organoheterocyclic compounds,Pyrroles,0,71,23,0,,6,601.0,94,0,False,unverified,False
+Organoheterocyclic compounds,Pyrrolines,0,47,19,0,,2,524.0,66,0,False,unverified,False
+Organoheterocyclic compounds,Pyrrolizidines,0,76,34,0,,2,414.0,110,0,False,unverified,False
+Organoheterocyclic compounds,Pyrrolizines,0,59,12,1,0.0,1,525.0,71,0,False,unverified,False
+Organoheterocyclic compounds,Pyrroloazepines,0,34,11,0,,1,835.0,45,0,False,unverified,False
+Organoheterocyclic compounds,Pyrrolopyrazines,1,8,0,1,1.0,1,607.0,9,0,False,unverified,False
+Organoheterocyclic compounds,Pyrrolopyridines,0,28,1,0,,2,622.0,29,0,False,unverified,False
+Organoheterocyclic compounds,Quinolidines,0,36,18,0,,1,574.0,54,0,False,unverified,False
+Organoheterocyclic compounds,Quinolizidines,0,108,40,0,,2,544.0,148,0,False,unverified,False
+Organoheterocyclic compounds,Quinolizines,0,42,21,0,,1,618.0,63,0,False,unverified,False
+Organoheterocyclic compounds,Quinuclidines,0,1,0,0,,1,185.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Tetrahydrofurans,0,238,61,0,,1,412.0,299,0,False,unverified,False
+Organoheterocyclic compounds,Tetrathianes,0,0,1,0,,1,21.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Thiadiazinanes,1,0,0,1,1.0,1,402.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Thiadiazines,2,0,0,2,1.0,1,758.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Thianes,0,9,1,0,,1,851.0,10,0,False,unverified,False
+Organoheterocyclic compounds,Thiazinanes,0,3,1,0,,2,1069.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Thiazines,0,4,0,0,,1,814.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Thienodiazepines,1,0,0,1,1.0,1,731.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Thienoimidazolidines,1,1,0,2,0.5,1,301.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Thiepanes,0,1,0,0,,1,607.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Thiochromanes,1,0,0,1,1.0,1,675.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Thiochromenes,2,0,0,2,1.0,1,786.0,2,0,False,unverified,False
+Organoheterocyclic compounds,Thiolactones,0,7,2,4,0.0,1,168.0,9,0,False,unverified,False
+Organoheterocyclic compounds,Thiolanes,0,1,3,0,,1,202.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Thiopyrans,0,2,3,0,,1,188.0,5,0,False,unverified,False
+Organoheterocyclic compounds,Triazinanes,0,1,0,0,,1,157.0,1,0,False,unverified,False
+Organoheterocyclic compounds,Triazines,14,14,0,16,0.875,7,419.0,28,0,False,pass,False
+Organoheterocyclic compounds,Triazolopyrimidines,5,0,0,5,1.0,1,458.0,5,0,False,unverified,False
+Organoheterocyclic compounds,Trithianes,1,0,3,1,1.0,1,95.0,4,0,False,unverified,False
+Organoheterocyclic compounds,Trithiolanes,0,3,0,0,,1,74.0,3,0,False,unverified,False
+Organometallic compounds,Organometalloid compounds,1,8,0,1,1.0,5,107.0,9,0,False,unverified,False
+Organophosphorus compounds,Alkylhalophosphines,0,1,0,0,,1,79.0,1,0,False,unverified,False
+Organophosphorus compounds,Organic phosphines and derivatives,2,0,0,2,1.0,1,137.0,2,0,False,unverified,False
+Organophosphorus compounds,Organothiophosphorus compounds,2,0,0,2,1.0,1,165.0,2,0,False,unverified,False
+Organosulfur compounds,Allyl sulfur compounds,0,8,1,0,,1,92.0,9,0,False,unverified,False
+Organosulfur compounds,Imidothioesters,0,7,0,0,,1,579.0,7,0,False,unverified,False
+Organosulfur compounds,Isothiocyanates,0,12,3,0,,1,150.0,15,0,False,unverified,False
+Organosulfur compounds,Isothioureas,2,0,0,2,1.0,1,109.0,2,0,False,unverified,False
+Organosulfur compounds,Organic trisulfides,0,10,4,0,,1,53.0,14,0,False,unverified,False
+Organosulfur compounds,Sulfenyl compounds,0,7,3,0,,1,54.0,10,0,False,unverified,False
+Organosulfur compounds,Thioamides,0,1,0,0,,1,142.0,1,0,False,unverified,False
+Organosulfur compounds,Thiocyanates,0,2,0,0,,1,251.0,2,0,False,unverified,False
+Organosulfur compounds,Thiols,2,1,0,2,1.0,1,129.0,3,0,False,unverified,False
+Organosulfur compounds,Thioureas,0,2,4,0,,1,183.0,6,0,False,unverified,False
+Phenylpropanoids and polyketides,2-arylbenzofuran flavonoids,0,430,259,0,,1,1141.0,689,0,False,unverified,False
+Phenylpropanoids and polyketides,"3,4-dihydrocoumarins",0,9,8,0,,1,535.0,17,0,False,unverified,False
+Phenylpropanoids and polyketides,Alpha-methyldeoxybenzoin flavonoids,3,4,0,3,1.0,1,632.0,7,0,False,unverified,False
+Phenylpropanoids and polyketides,Angucyclines,0,130,2,0,,1,1368.0,132,0,False,unverified,False
+Phenylpropanoids and polyketides,Aurone flavonoids,0,10,2,0,,2,813.0,12,0,False,unverified,False
+Phenylpropanoids and polyketides,Cinnamaldehydes,0,3,7,0,,1,648.0,10,0,False,unverified,False
+Phenylpropanoids and polyketides,Cinnamyl alcohols,0,38,22,0,,1,548.0,60,0,False,unverified,False
+Phenylpropanoids and polyketides,Isochromanequinones,0,116,24,0,,2,821.0,140,0,False,unverified,False
+Phenylpropanoids and polyketides,Kavalactones,0,11,2,0,,1,734.0,13,0,False,unverified,False
+Phenylpropanoids and polyketides,Macrolactams,0,7,2,0,,1,1168.0,9,0,False,unverified,False
+Phenylpropanoids and polyketides,Macrolide lactams,0,106,3,0,,1,1037.0,109,0,False,unverified,False
+Phenylpropanoids and polyketides,Macrolides and analogues,0,89,8,0,,3,1092.0,97,0,False,unverified,False
+Phenylpropanoids and polyketides,Ochratoxins and related substances,0,4,0,0,,1,991.0,4,0,False,unverified,False
+Phenylpropanoids and polyketides,"Saxitoxins, gonyautoxins, and derivatives",0,32,0,0,,1,719.0,32,0,False,unverified,False
+Phenylpropanoids and polyketides,Sterigmatocystins,0,24,1,0,,1,1150.0,25,0,False,unverified,False

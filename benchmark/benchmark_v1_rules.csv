@@ -1,0 +1,993 @@
+mol_id,ref_has_rule,ref_rule_hit,rule_hits,n_candidates,acceptable_classes,n_acceptable
+BM0001,True,True,Benzene and substituted derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3,Benzene and substituted derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0002,True,True,Benzopyrans|Coumarins and derivatives|Isoflavonoids,3,Benzopyrans|Coumarins and derivatives|Isoflavonoids,3
+BM0003,True,True,Sphingolipids,1,Sphingolipids,1
+BM0004,True,True,Benzofurans,1,Benzofurans,1
+BM0005,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols,4,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols,4
+BM0006,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0007,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0008,True,True,Imidazopyrimidines,1,Imidazopyrimidines,1
+BM0009,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0010,False,False,Indoles and derivatives,2,Carboxylic acids and derivatives|Indoles and derivatives,2
+BM0011,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0012,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0013,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0014,True,True,Benzene and substituted derivatives|Benzodioxoles,2,Benzene and substituted derivatives|Benzodioxoles,2
+BM0015,False,False,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,4,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids|Organic sulfuric acids and derivatives|Phenols,5
+BM0016,False,False,,1,Organooxygen compounds,1
+BM0017,True,True,Benzopyrans,1,Benzopyrans,1
+BM0018,True,True,Benzofurans,1,Benzofurans,1
+BM0019,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0020,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4
+BM0021,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0022,True,True,Naphthalenes|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Naphthalenes|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0023,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0024,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenols,3
+BM0025,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0026,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0027,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0028,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0029,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0030,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0031,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0032,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives,4
+BM0033,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0034,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0035,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0036,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0037,True,True,Benzopyrans,1,Benzopyrans,1
+BM0038,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0039,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0040,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0041,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives,4
+BM0042,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0043,True,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Naphthalenes|Phenols,3
+BM0044,True,True,Naphthalenes|Phenanthrenes and derivatives,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0045,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0046,True,True,Benzofurans,1,Benzofurans,1
+BM0047,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0048,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5
+BM0049,True,True,Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,4
+BM0050,True,True,Sphingolipids,1,Sphingolipids,1
+BM0051,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0052,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0053,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0054,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0055,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0056,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0057,True,True,Azoles,1,Azoles,1
+BM0058,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0059,True,True,Benzofurans|Benzopyrans|Isoflavonoids|Phenols,4,Benzofurans|Benzopyrans|Isoflavonoids|Phenols,4
+BM0060,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0061,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0062,False,False,,1,Carboxylic acids and derivatives,1
+BM0063,False,False,,1,Prenol lipids,1
+BM0064,False,False,Steroids and steroid derivatives,2,Organooxygen compounds|Steroids and steroid derivatives,2
+BM0065,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0066,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0067,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0068,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0069,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0070,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0071,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0072,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0073,True,True,Sphingolipids,1,Sphingolipids,1
+BM0074,True,True,Azoles|Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,5,Azoles|Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,5
+BM0075,True,True,Phenols,1,Phenols,1
+BM0076,True,True,Azoles|Benzene and substituted derivatives|Piperidines,3,Azoles|Benzene and substituted derivatives|Piperidines,3
+BM0077,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0078,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols|Piperidines,5,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols|Piperidines,6
+BM0079,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0080,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0081,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0082,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0083,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0084,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0085,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0086,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0087,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0088,True,True,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4
+BM0089,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0090,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0091,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0092,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0093,True,True,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3
+BM0094,False,False,,1,Prenol lipids,1
+BM0095,True,True,Azoles|Benzene and substituted derivatives|Piperidines,3,Azoles|Benzene and substituted derivatives|Piperidines,3
+BM0096,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0097,False,False,,1,Carboxylic acids and derivatives,1
+BM0098,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0099,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0100,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3
+BM0101,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0102,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0103,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0104,True,True,Diazanaphthalenes|Isoquinolines and derivatives|Pyridines and derivatives|Quinolines and derivatives,4,Diazanaphthalenes|Isoquinolines and derivatives|Pyridines and derivatives|Quinolines and derivatives,4
+BM0105,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0106,True,True,Sphingolipids,1,Sphingolipids,1
+BM0107,True,True,Diazanaphthalenes|Indoles and derivatives,2,Diazanaphthalenes|Indoles and derivatives,2
+BM0108,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0109,True,True,Diazanaphthalenes|Isoquinolines and derivatives|Phenols|Pyridines and derivatives,4,Diazanaphthalenes|Isoquinolines and derivatives|Phenols|Pyridines and derivatives,4
+BM0110,True,True,Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Quinolines and derivatives,5,Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Quinolines and derivatives,5
+BM0111,True,True,Azoles,1,Azoles,1
+BM0112,True,True,Benzopyrans|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Benzopyrans|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0113,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0114,True,True,Azoles|Indoles and derivatives|Pyridines and derivatives,3,Azoles|Indoles and derivatives|Pyridines and derivatives,3
+BM0115,True,True,Benzene and substituted derivatives|Indoles and derivatives|Pyridines and derivatives,3,Benzene and substituted derivatives|Indoles and derivatives|Pyridines and derivatives,3
+BM0116,False,False,,1,Prenol lipids,1
+BM0117,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0118,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0119,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0120,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0121,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0122,True,True,Naphthalenes,1,Naphthalenes,1
+BM0123,True,True,Benzene and substituted derivatives|Benzofurans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzofurans|Flavonoids|Phenols,4
+BM0124,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0125,True,True,Benzene and substituted derivatives|Benzopyrans,2,Benzene and substituted derivatives|Benzopyrans,2
+BM0126,True,True,Benzene and substituted derivatives|Glycerolipids|Phenols,3,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids|Phenols,4
+BM0127,True,True,Isoquinolines and derivatives,1,Isoquinolines and derivatives,1
+BM0128,False,False,,1,Prenol lipids,1
+BM0129,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0130,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0131,True,True,Benzene and substituted derivatives|Benzodioxoles,2,Benzene and substituted derivatives|Benzodioxoles,2
+BM0132,True,True,Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives,3,Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives,3
+BM0133,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids,3
+BM0134,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0135,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0136,True,True,Benzopyrans|Flavonoids|Phenols,3,Benzopyrans|Flavonoids|Phenols,3
+BM0137,True,True,Isoquinolines and derivatives,1,Isoquinolines and derivatives,1
+BM0138,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0139,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0140,True,True,Azoles|Imidazopyrimidines|Organic sulfuric acids and derivatives|Purine nucleosides,4,Azoles|Imidazopyrimidines|Organic sulfuric acids and derivatives|Purine nucleosides,4
+BM0141,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0142,True,False,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4
+BM0143,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0144,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0145,False,False,,1,Organooxygen compounds,1
+BM0146,True,True,Diazanaphthalenes|Isoquinolines and derivatives|Piperidines|Pyridines and derivatives,4,Diazanaphthalenes|Isoquinolines and derivatives|Piperidines|Pyridines and derivatives,4
+BM0147,True,True,Benzopyrans|Isoflavonoids|Phenols,3,Benzopyrans|Isoflavonoids|Phenols,3
+BM0148,True,True,Sphingolipids,1,Sphingolipids,1
+BM0149,True,True,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0150,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0151,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0152,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0153,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0154,True,True,Sphingolipids,1,Sphingolipids,1
+BM0155,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0156,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives,3,Benzofurans|Benzopyrans|Coumarins and derivatives,3
+BM0157,True,True,Imidazopyrimidines,1,Imidazopyrimidines,1
+BM0158,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0159,True,True,Benzene and substituted derivatives|Naphthalenes,2,Benzene and substituted derivatives|Naphthalenes,2
+BM0160,True,True,Benzene and substituted derivatives|Benzodioxoles|Phenols|Stilbenes,4,Benzene and substituted derivatives|Benzodioxoles|Phenols|Stilbenes,4
+BM0161,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0162,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0163,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0164,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0165,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0166,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0167,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0168,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0169,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0170,True,True,Benzodioxoles|Isoquinolines and derivatives|Pyridines and derivatives,3,Benzodioxoles|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0171,True,True,Benzodioxoles|Piperidines,2,Benzodioxoles|Piperidines,2
+BM0172,False,False,,1,Prenol lipids,1
+BM0173,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0174,False,False,,1,Carboxylic acids and derivatives,1
+BM0175,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0176,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenols,3
+BM0177,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0178,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives,3,Benzofurans|Benzopyrans|Coumarins and derivatives,3
+BM0179,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0180,True,True,Benzopyrans|Isoflavonoids|Phenols,3,Benzopyrans|Isoflavonoids|Phenols,3
+BM0181,True,True,Sphingolipids,1,Sphingolipids,1
+BM0182,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0183,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0184,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0185,True,True,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3
+BM0186,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0187,True,True,Piperidines|Pyridines and derivatives,2,Piperidines|Pyridines and derivatives,2
+BM0188,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0189,True,True,Benzofurans,1,Benzofurans,1
+BM0190,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0191,True,True,Naphthalenes|Phenanthrenes and derivatives,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0192,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0193,True,True,Indoles and derivatives|Organic sulfuric acids and derivatives,2,Indoles and derivatives|Organic sulfuric acids and derivatives,2
+BM0194,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0195,True,True,Benzopyrans|Naphthalenes|Phenols,3,Benzopyrans|Naphthalenes|Phenols,3
+BM0196,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0197,True,True,Piperidines|Quinolines and derivatives,2,Piperidines|Quinolines and derivatives,2
+BM0198,False,False,,1,Organooxygen compounds,1
+BM0199,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0200,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0201,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0202,True,True,Benzene and substituted derivatives|Benzodioxoles,2,Benzene and substituted derivatives|Benzodioxoles,2
+BM0203,True,True,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0204,True,True,Diazanaphthalenes|Indoles and derivatives,2,Diazanaphthalenes|Indoles and derivatives,2
+BM0205,False,False,,1,Organooxygen compounds,1
+BM0206,False,False,,1,Prenol lipids,1
+BM0207,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0208,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0209,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0210,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids,3,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids,3
+BM0211,True,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0212,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0213,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0214,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0215,True,True,Benzene and substituted derivatives|Glycerolipids,2,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids,3
+BM0216,True,True,Benzene and substituted derivatives|Stilbenes,2,Benzene and substituted derivatives|Stilbenes,2
+BM0217,False,False,,1,Prenol lipids,1
+BM0218,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0219,True,True,Indoles and derivatives|Naphthalenes,2,Indoles and derivatives|Naphthalenes,2
+BM0220,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0221,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0222,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0223,False,False,,1,Carboxylic acids and derivatives,1
+BM0224,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0225,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0226,True,True,Benzopyrans|Isoflavonoids|Naphthalenes|Phenols,4,Benzopyrans|Isoflavonoids|Naphthalenes|Phenols,4
+BM0227,True,True,Indoles and derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3,Indoles and derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0228,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids,3,Benzene and substituted derivatives|Benzopyrans|Flavonoids,3
+BM0229,True,True,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3
+BM0230,True,True,Quinolines and derivatives,1,Quinolines and derivatives,1
+BM0231,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0232,True,True,Naphthalenes|Phenols,2,Naphthalenes|Phenols,2
+BM0233,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0234,True,True,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives,3,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives,3
+BM0235,True,True,Azoles|Benzene and substituted derivatives|Phenols,3,Azoles|Benzene and substituted derivatives|Phenols,3
+BM0236,True,True,Azoles,1,Azoles,1
+BM0237,True,True,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0238,False,False,,1,Organooxygen compounds,1
+BM0239,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0240,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0241,True,True,Indoles and derivatives|Organic sulfuric acids and derivatives|Phenols,3,Indoles and derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0242,False,False,,1,Carboxylic acids and derivatives,1
+BM0243,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0244,False,False,Pyridines and derivatives,2,Carboxylic acids and derivatives|Pyridines and derivatives,2
+BM0245,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0246,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Phenols|Prenol lipids,3
+BM0247,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0248,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0249,True,True,Azoles|Benzene and substituted derivatives|Indoles and derivatives|Phenols,4,Azoles|Benzene and substituted derivatives|Indoles and derivatives|Phenols,4
+BM0250,False,False,,1,Organooxygen compounds,1
+BM0251,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0252,False,False,,1,Organooxygen compounds,1
+BM0253,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0254,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0255,True,True,Benzofurans,1,Benzofurans,1
+BM0256,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0257,True,True,Benzene and substituted derivatives|Diazanaphthalenes|Indoles and derivatives,3,Benzene and substituted derivatives|Diazanaphthalenes|Indoles and derivatives,3
+BM0258,True,True,Sphingolipids,1,Sphingolipids,1
+BM0259,True,True,Benzodioxoles|Diazanaphthalenes,2,Benzodioxoles|Diazanaphthalenes,2
+BM0260,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0261,True,True,Azoles|Piperidines,2,Azoles|Piperidines,2
+BM0262,True,True,Benzene and substituted derivatives|Pteridines and derivatives,2,Benzene and substituted derivatives|Pteridines and derivatives,2
+BM0263,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0264,False,False,,1,Prenol lipids,1
+BM0265,True,True,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives|Isoflavonoids|Phenols,5,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives|Isoflavonoids|Phenols,5
+BM0266,True,True,Azoles|Imidazopyrimidines|Organic sulfuric acids and derivatives|Purine nucleosides,4,Azoles|Imidazopyrimidines|Organic sulfuric acids and derivatives|Purine nucleosides,4
+BM0267,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0268,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0269,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0270,True,True,Diazanaphthalenes|Naphthalenes,2,Diazanaphthalenes|Naphthalenes,2
+BM0271,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0272,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0273,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0274,True,True,Benzopyrans|Isoflavonoids|Naphthalenes|Phenols,4,Benzopyrans|Isoflavonoids|Naphthalenes|Phenols,4
+BM0275,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0276,True,True,Benzene and substituted derivatives|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Benzene and substituted derivatives|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0277,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0278,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0279,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0280,True,True,Indoles and derivatives|Quinolines and derivatives,2,Indoles and derivatives|Quinolines and derivatives,2
+BM0281,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0282,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0283,True,True,Phenols|Pyridines and derivatives|Quinolines and derivatives,3,Phenols|Pyridines and derivatives|Quinolines and derivatives,3
+BM0284,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0285,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0286,True,True,Benzene and substituted derivatives|Indoles and derivatives,2,Benzene and substituted derivatives|Indoles and derivatives,2
+BM0287,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0288,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0289,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0290,True,True,Imidazopyrimidines,1,Imidazopyrimidines,1
+BM0291,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Organooxygen compounds|Phenols,3
+BM0292,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0293,True,True,Sphingolipids,1,Sphingolipids,1
+BM0294,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0295,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0296,False,False,,1,Carboxylic acids and derivatives,1
+BM0297,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0298,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0299,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0300,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0301,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0302,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2
+BM0303,True,True,Benzene and substituted derivatives|Benzofurans|Stilbenes,3,Benzene and substituted derivatives|Benzofurans|Stilbenes,3
+BM0304,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0305,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0306,True,True,Benzodioxoles|Naphthalenes|Phenols,3,Benzodioxoles|Naphthalenes|Phenols,3
+BM0307,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0308,True,True,Sphingolipids,1,Sphingolipids,1
+BM0309,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0310,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0311,False,False,,1,Organooxygen compounds,1
+BM0312,True,True,Sphingolipids,1,Sphingolipids,1
+BM0313,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0314,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0315,False,False,,1,Carboxylic acids and derivatives,1
+BM0316,False,False,Benzene and substituted derivatives|Pteridines and derivatives,3,Benzene and substituted derivatives|Carboxylic acids and derivatives|Pteridines and derivatives,3
+BM0317,False,False,,1,Prenol lipids,1
+BM0318,True,True,Benzene and substituted derivatives|Pyridines and derivatives|Stilbenes,3,Benzene and substituted derivatives|Pyridines and derivatives|Stilbenes,3
+BM0319,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0320,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0321,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0322,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0323,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids,3
+BM0324,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0325,True,True,Benzene and substituted derivatives|Benzopyrans|Phenols,3,Benzene and substituted derivatives|Benzopyrans|Phenols,3
+BM0326,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0327,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0328,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3
+BM0329,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0330,True,True,Piperidines,1,Piperidines,1
+BM0331,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0332,False,False,,1,Prenol lipids,1
+BM0333,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0334,True,True,Diazanaphthalenes|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Diazanaphthalenes|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0335,True,True,Sphingolipids,1,Sphingolipids,1
+BM0336,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0337,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0338,True,True,Benzodioxoles|Stilbenes,2,Benzodioxoles|Stilbenes,2
+BM0339,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0340,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Organooxygen compounds|Phenols,3
+BM0341,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives|Isoflavonoids|Phenols,5,Benzofurans|Benzopyrans|Coumarins and derivatives|Isoflavonoids|Phenols,5
+BM0342,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0343,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0344,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0345,True,True,Benzene and substituted derivatives|Benzopyrans|Phenols|Stilbenes,4,Benzene and substituted derivatives|Benzopyrans|Phenols|Stilbenes,4
+BM0346,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0347,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0348,True,True,Phenanthrenes and derivatives|Phenols|Piperidines,3,Anthracenes|Phenanthrenes and derivatives|Phenols|Piperidines,4
+BM0349,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0350,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0351,True,True,Benzene and substituted derivatives|Diazanaphthalenes,2,Benzene and substituted derivatives|Diazanaphthalenes,2
+BM0352,True,True,Azoles,1,Azoles,1
+BM0353,True,False,Benzopyrans|Coumarins and derivatives|Naphthalenes|Phenols,5,Benzopyrans|Coumarins and derivatives|Naphthalenes|Phenols|Steroids and steroid derivatives,5
+BM0354,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0355,True,True,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3
+BM0356,True,True,Diazanaphthalenes|Indoles and derivatives,2,Diazanaphthalenes|Indoles and derivatives,2
+BM0357,True,True,Sphingolipids,1,Sphingolipids,1
+BM0358,True,True,Naphthalenes|Phenanthrenes and derivatives|Steroids and steroid derivatives,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Steroids and steroid derivatives,4
+BM0359,False,False,,1,Prenol lipids,1
+BM0360,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0361,True,True,Imidazopyrimidines|Organic sulfuric acids and derivatives,2,Imidazopyrimidines|Organic sulfuric acids and derivatives,2
+BM0362,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0363,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0364,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0365,True,True,Benzene and substituted derivatives|Phenols|Pyridines and derivatives|Stilbenes,4,Benzene and substituted derivatives|Phenols|Pyridines and derivatives|Stilbenes,4
+BM0366,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0367,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0368,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0369,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0370,True,True,Benzene and substituted derivatives|Naphthalenes,2,Benzene and substituted derivatives|Naphthalenes,2
+BM0371,True,True,Azoles,1,Azoles,1
+BM0372,False,False,Diazanaphthalenes|Indoles and derivatives|Piperidines,4,Carboxylic acids and derivatives|Diazanaphthalenes|Indoles and derivatives|Piperidines,4
+BM0373,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0374,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0375,True,True,Naphthalenes,1,Naphthalenes,1
+BM0376,True,True,Benzopyrans,1,Benzopyrans,1
+BM0377,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0378,True,True,Organic sulfuric acids and derivatives|Phenanthrenes and derivatives|Steroids and steroid derivatives,3,Organic sulfuric acids and derivatives|Phenanthrenes and derivatives|Steroids and steroid derivatives,3
+BM0379,True,False,Naphthalenes,2,Naphthalenes|Steroids and steroid derivatives,2
+BM0380,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0381,True,True,Benzene and substituted derivatives|Indoles and derivatives,2,Benzene and substituted derivatives|Indoles and derivatives,2
+BM0382,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0383,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0384,True,True,Sphingolipids,1,Sphingolipids,1
+BM0385,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0386,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0387,False,False,,1,Prenol lipids,1
+BM0388,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0389,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0390,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0391,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0392,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0393,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0394,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0395,True,True,Naphthalenes,1,Naphthalenes,1
+BM0396,True,True,Indoles and derivatives|Quinolines and derivatives,2,Indoles and derivatives|Quinolines and derivatives,2
+BM0397,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0398,True,True,Benzopyrans|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Benzopyrans|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0399,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0400,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0401,True,True,Benzofurans,1,Benzofurans,1
+BM0402,True,True,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0403,True,True,Indoles and derivatives|Naphthalenes|Phenols,3,Indoles and derivatives|Naphthalenes|Phenols,3
+BM0404,True,True,Azoles,1,Azoles,1
+BM0405,True,True,Benzene and substituted derivatives|Piperidines|Pyridines and derivatives|Quinolines and derivatives,4,Benzene and substituted derivatives|Piperidines|Pyridines and derivatives|Quinolines and derivatives,4
+BM0406,True,True,Sphingolipids,1,Sphingolipids,1
+BM0407,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0408,True,True,Indoles and derivatives|Phenols,2,Indoles and derivatives|Phenols,2
+BM0409,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0410,True,False,Isoquinolines and derivatives|Pyridines and derivatives,3,Benzopyrans|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0411,False,False,Azoles,2,Azoles|Fatty Acyls|Glycerolipids,3
+BM0412,True,True,Benzofurans,1,Benzofurans,1
+BM0413,True,True,Diazanaphthalenes|Indoles and derivatives,2,Diazanaphthalenes|Indoles and derivatives,2
+BM0414,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0415,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0416,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0417,True,False,Benzopyrans|Phenols,3,Benzene and substituted derivatives|Benzopyrans|Phenols,3
+BM0418,True,True,Isoquinolines and derivatives|Naphthalenes|Phenols,3,Isoquinolines and derivatives|Naphthalenes|Phenols,3
+BM0419,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0420,True,True,Azoles|Indoles and derivatives,2,Azoles|Indoles and derivatives,2
+BM0421,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0422,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0423,True,True,Indoles and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4,Indoles and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4
+BM0424,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0425,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0426,True,True,Isoquinolines and derivatives|Pyridines and derivatives,2,Isoquinolines and derivatives|Pyridines and derivatives,2
+BM0427,True,True,Isoquinolines and derivatives|Pyridines and derivatives,2,Isoquinolines and derivatives|Pyridines and derivatives,2
+BM0428,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0429,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0430,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0431,False,False,,1,Organooxygen compounds,1
+BM0432,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0433,True,True,Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,4
+BM0434,True,True,Indoles and derivatives|Phenols|Pyridines and derivatives,3,Indoles and derivatives|Phenols|Pyridines and derivatives,3
+BM0435,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0436,True,True,Azoles|Benzene and substituted derivatives|Phenols,3,Azoles|Benzene and substituted derivatives|Phenols,3
+BM0437,True,True,Benzene and substituted derivatives|Benzofurans,2,Benzene and substituted derivatives|Benzofurans,2
+BM0438,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0439,True,False,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4
+BM0440,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0441,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0442,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0443,True,False,,1,Naphthalenes,1
+BM0444,True,True,Sphingolipids,1,Sphingolipids,1
+BM0445,True,True,Benzopyrans,1,Benzopyrans,1
+BM0446,True,True,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2
+BM0447,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4
+BM0448,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0449,True,True,Sphingolipids,1,Sphingolipids,1
+BM0450,True,True,Piperidines,1,Piperidines,1
+BM0451,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0452,True,True,Benzopyrans|Phenols|Piperidines,3,Benzopyrans|Phenols|Piperidines,3
+BM0453,True,True,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Steroids and steroid derivatives,4,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Steroids and steroid derivatives,4
+BM0454,True,True,Piperidines,1,Piperidines,1
+BM0455,True,True,Benzofurans,1,Benzofurans,1
+BM0456,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0457,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0458,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0459,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0460,False,False,,1,Organooxygen compounds,1
+BM0461,True,True,Benzene and substituted derivatives|Stilbenes,2,Benzene and substituted derivatives|Stilbenes,2
+BM0462,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0463,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0464,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0465,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0466,False,False,,1,Carboxylic acids and derivatives,1
+BM0467,True,True,Benzodioxoles|Benzopyrans|Isoflavonoids,3,Benzodioxoles|Benzopyrans|Isoflavonoids,3
+BM0468,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0469,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3
+BM0470,False,False,Steroids and steroid derivatives,2,Prenol lipids|Steroids and steroid derivatives,2
+BM0471,True,True,Diazanaphthalenes|Quinolines and derivatives,2,Diazanaphthalenes|Quinolines and derivatives,2
+BM0472,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0473,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0474,False,False,,1,Prenol lipids,1
+BM0475,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0476,False,False,,1,Organooxygen compounds,1
+BM0477,True,True,Azoles,1,Azoles,1
+BM0478,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0479,False,False,,1,Carboxylic acids and derivatives,1
+BM0480,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0481,True,True,Benzodioxoles|Piperidines,2,Benzodioxoles|Piperidines,2
+BM0482,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0483,True,True,Diazanaphthalenes|Indoles and derivatives|Piperidines|Quinolines and derivatives,4,Diazanaphthalenes|Indoles and derivatives|Piperidines|Quinolines and derivatives,4
+BM0484,True,True,Indoles and derivatives|Organic sulfuric acids and derivatives,2,Indoles and derivatives|Organic sulfuric acids and derivatives,2
+BM0485,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0486,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0487,True,True,Benzene and substituted derivatives|Stilbenes,2,Benzene and substituted derivatives|Stilbenes,2
+BM0488,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0489,True,True,Sphingolipids,1,Sphingolipids,1
+BM0490,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0491,False,False,,1,Carboxylic acids and derivatives,1
+BM0492,True,True,Benzene and substituted derivatives|Diazanaphthalenes,2,Benzene and substituted derivatives|Diazanaphthalenes,2
+BM0493,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0494,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0495,True,True,Benzene and substituted derivatives|Pyridines and derivatives|Quinolines and derivatives,3,Benzene and substituted derivatives|Pyridines and derivatives|Quinolines and derivatives,3
+BM0496,True,True,Benzopyrans,1,Benzopyrans,1
+BM0497,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0498,True,True,Benzofurans,1,Benzofurans,1
+BM0499,True,True,Benzene and substituted derivatives|Benzofurans|Phenols|Stilbenes,4,Benzene and substituted derivatives|Benzofurans|Phenols|Stilbenes,4
+BM0500,True,True,Indoles and derivatives|Piperidines,2,Indoles and derivatives|Piperidines,2
+BM0501,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0502,True,True,Sphingolipids,1,Sphingolipids,1
+BM0503,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0504,True,True,Indoles and derivatives|Organic sulfuric acids and derivatives,2,Indoles and derivatives|Organic sulfuric acids and derivatives,2
+BM0505,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0506,False,False,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,4,Benzene and substituted derivatives|Carboxylic acids and derivatives|Phenols|Phenylpropanoic acids,4
+BM0507,True,True,Isoquinolines and derivatives|Naphthalenes,2,Isoquinolines and derivatives|Naphthalenes,2
+BM0508,True,True,Phenols|Pyridines and derivatives|Quinolines and derivatives,3,Phenols|Pyridines and derivatives|Quinolines and derivatives,3
+BM0509,True,True,Azoles|Benzene and substituted derivatives|Phenols,3,Azoles|Benzene and substituted derivatives|Phenols,3
+BM0510,False,False,,1,Prenol lipids,1
+BM0511,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives,3,Benzofurans|Benzopyrans|Coumarins and derivatives,3
+BM0512,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0513,False,False,,1,Prenol lipids,1
+BM0514,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0515,True,True,Naphthalenes|Phenols,2,Naphthalenes|Phenols,2
+BM0516,True,True,Benzopyrans|Indoles and derivatives,2,Benzopyrans|Indoles and derivatives,2
+BM0517,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0518,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0519,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0520,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0521,True,True,Azoles,1,Azoles,1
+BM0522,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0523,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0524,False,False,Benzopyrans|Phenols,3,Benzopyrans|Phenols|Prenol lipids,3
+BM0525,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0526,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0527,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0528,True,True,Azoles|Diazanaphthalenes,2,Azoles|Diazanaphthalenes,2
+BM0529,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0530,False,False,,1,Organooxygen compounds,1
+BM0531,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0532,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0533,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0534,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0535,True,True,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3
+BM0536,True,True,Naphthalenes,1,Naphthalenes,1
+BM0537,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0538,True,True,Anthracenes|Naphthalenes|Pyridines and derivatives,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Pyridines and derivatives,4
+BM0539,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0540,True,True,Piperidines,1,Piperidines,1
+BM0541,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0542,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0543,True,True,Benzene and substituted derivatives|Benzofurans,2,Benzene and substituted derivatives|Benzofurans,2
+BM0544,False,False,,1,Organooxygen compounds,1
+BM0545,True,True,Benzopyrans|Isoflavonoids,2,Benzopyrans|Isoflavonoids,2
+BM0546,True,False,,1,Steroids and steroid derivatives,1
+BM0547,False,False,Azoles|Imidazopyrimidines|Purine nucleosides,4,Azoles|Carboxylic acids and derivatives|Imidazopyrimidines|Purine nucleosides,4
+BM0548,True,True,Benzene and substituted derivatives|Glycerolipids|Phenols,3,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids|Phenols,4
+BM0549,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0550,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0551,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Organic sulfuric acids and derivatives,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Organic sulfuric acids and derivatives,4
+BM0552,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0553,True,False,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives,4,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives|Naphthalenes,4
+BM0554,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0555,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0556,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0557,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0558,True,True,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Phenols,4,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0559,True,True,Benzene and substituted derivatives|Indoles and derivatives|Phenols,3,Benzene and substituted derivatives|Indoles and derivatives|Phenols,3
+BM0560,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0561,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0562,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Organooxygen compounds|Phenols,3
+BM0563,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0564,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0565,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0566,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0567,True,True,Benzofurans,1,Benzofurans,1
+BM0568,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0569,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0570,True,True,Azoles|Benzene and substituted derivatives|Piperidines,3,Azoles|Benzene and substituted derivatives|Piperidines,3
+BM0571,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0572,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0573,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0574,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0575,True,True,Azoles|Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,4,Azoles|Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,4
+BM0576,True,True,Benzofurans|Benzopyrans,2,Benzofurans|Benzopyrans,2
+BM0577,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Naphthalenes|Phenols,5,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Naphthalenes|Phenols,5
+BM0578,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0579,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0580,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0581,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0582,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0583,False,False,Steroids and steroid derivatives,2,Prenol lipids|Steroids and steroid derivatives,2
+BM0584,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0585,True,True,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2
+BM0586,True,True,Isoquinolines and derivatives|Pyridines and derivatives,2,Isoquinolines and derivatives|Pyridines and derivatives,2
+BM0587,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0588,True,True,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,3,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,3
+BM0589,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0590,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Organooxygen compounds,2
+BM0591,True,True,Benzene and substituted derivatives|Benzodioxoles|Isoquinolines and derivatives,3,Benzene and substituted derivatives|Benzodioxoles|Isoquinolines and derivatives,3
+BM0592,True,True,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives,3,Benzene and substituted derivatives|Benzopyrans|Coumarins and derivatives,3
+BM0593,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0594,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0595,False,False,Sphingolipids,2,Fatty Acyls|Glycerolipids|Sphingolipids,3
+BM0596,True,True,Benzofurans,1,Benzofurans,1
+BM0597,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Purine nucleosides,4,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Purine nucleosides,4
+BM0598,True,True,Benzene and substituted derivatives|Phenylpropanoic acids|Pyridines and derivatives,3,Benzene and substituted derivatives|Phenylpropanoic acids|Pyridines and derivatives,3
+BM0599,True,True,Isoquinolines and derivatives|Naphthalenes,2,Isoquinolines and derivatives|Naphthalenes,2
+BM0600,True,False,,1,Steroids and steroid derivatives,1
+BM0601,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0602,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0603,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0604,True,True,"Benzene and substituted derivatives|Benzofurans|Linear 1,3-diarylpropanoids",3,"Benzene and substituted derivatives|Benzofurans|Linear 1,3-diarylpropanoids",3
+BM0605,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0606,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0607,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0608,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0609,True,True,Benzene and substituted derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3,Benzene and substituted derivatives|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0610,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0611,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0612,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0613,True,True,Benzofurans|Phenols,2,Benzofurans|Phenols,2
+BM0614,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0615,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0616,True,True,Naphthalenes,1,Naphthalenes,1
+BM0617,True,True,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,3,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,3
+BM0618,False,False,,1,Organooxygen compounds,1
+BM0619,True,True,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4
+BM0620,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0621,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0622,True,True,Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives,3,Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives,3
+BM0623,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2
+BM0624,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0625,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0626,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0627,True,True,Azoles,1,Azoles,1
+BM0628,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0629,True,True,Imidazopyrimidines,1,Imidazopyrimidines,1
+BM0630,True,True,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2
+BM0631,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0632,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0633,True,True,Piperidines,1,Piperidines,1
+BM0634,False,False,,1,Organooxygen compounds,1
+BM0635,False,False,Benzene and substituted derivatives|Isoquinolines and derivatives|Pyridines and derivatives,4,Benzene and substituted derivatives|Carboxylic acids and derivatives|Isoquinolines and derivatives|Pyridines and derivatives,4
+BM0636,True,True,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Piperidines,4,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Piperidines,4
+BM0637,True,True,Benzopyrans|Isoquinolines and derivatives|Pyridines and derivatives,3,Benzopyrans|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0638,True,True,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3,Benzene and substituted derivatives|Isoquinolines and derivatives|Phenols,3
+BM0639,True,True,Azoles,1,Azoles,1
+BM0640,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0641,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0642,True,True,Phenols|Pyridines and derivatives|Quinolines and derivatives,3,Phenols|Pyridines and derivatives|Quinolines and derivatives,3
+BM0643,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0644,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0645,True,True,Benzodioxoles|Isoquinolines and derivatives|Pyridines and derivatives,3,Benzodioxoles|Isoquinolines and derivatives|Pyridines and derivatives,3
+BM0646,True,True,Isoquinolines and derivatives|Phenols|Pyridines and derivatives,3,Isoquinolines and derivatives|Phenols|Pyridines and derivatives,3
+BM0647,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0648,True,True,Azoles,1,Azoles,1
+BM0649,True,True,Piperidines,1,Piperidines,1
+BM0650,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0651,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0652,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0653,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0654,False,False,,1,Prenol lipids,1
+BM0655,True,True,Benzene and substituted derivatives|Diazanaphthalenes|Pyridines and derivatives,3,Benzene and substituted derivatives|Diazanaphthalenes|Pyridines and derivatives,3
+BM0656,True,True,Quinolines and derivatives,1,Quinolines and derivatives,1
+BM0657,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0658,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0659,True,True,Azoles|Benzene and substituted derivatives|Phenols,3,Azoles|Benzene and substituted derivatives|Phenols,3
+BM0660,True,True,Benzene and substituted derivatives|Benzodioxoles|Benzopyrans|Flavonoids|Phenols,5,Benzene and substituted derivatives|Benzodioxoles|Benzopyrans|Flavonoids|Phenols,5
+BM0661,True,True,Diazanaphthalenes|Pyridines and derivatives|Quinolines and derivatives,3,Diazanaphthalenes|Pyridines and derivatives|Quinolines and derivatives,3
+BM0662,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0663,True,True,Benzopyrans|Naphthalenes|Phenols,3,Benzopyrans|Naphthalenes|Phenols,3
+BM0664,True,True,Sphingolipids,1,Sphingolipids,1
+BM0665,True,True,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0666,False,False,Pyridines and derivatives,2,Carboxylic acids and derivatives|Pyridines and derivatives,2
+BM0667,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0668,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0669,True,True,Benzene and substituted derivatives|Benzofurans|Benzopyrans|Flavonoids,4,Benzene and substituted derivatives|Benzofurans|Benzopyrans|Flavonoids,4
+BM0670,False,False,,1,Organooxygen compounds,1
+BM0671,False,False,,1,Organooxygen compounds,1
+BM0672,True,True,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Phenols,4,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0673,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0674,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Carboxylic acids and derivatives|Phenols,3
+BM0675,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0676,True,True,Piperidines,1,Piperidines,1
+BM0677,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0678,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0679,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0680,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5
+BM0681,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0682,False,False,,1,Carboxylic acids and derivatives,1
+BM0683,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0684,True,True,Benzene and substituted derivatives|Benzodioxoles|Piperidines,3,Benzene and substituted derivatives|Benzodioxoles|Piperidines,3
+BM0685,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0686,True,True,Piperidines,1,Piperidines,1
+BM0687,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0688,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0689,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0690,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids,3,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids,3
+BM0691,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0692,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Prenol lipids,2
+BM0693,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0694,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0695,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0696,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0697,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0698,True,True,Benzene and substituted derivatives|Benzofurans|Phenols|Stilbenes,4,Benzene and substituted derivatives|Benzofurans|Phenols|Stilbenes,4
+BM0699,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3,Azoles|Benzene and substituted derivatives|Imidazopyrimidines,3
+BM0700,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0701,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0702,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0703,True,True,Piperidines,1,Piperidines,1
+BM0704,True,True,Isoquinolines and derivatives|Naphthalenes,2,Isoquinolines and derivatives|Naphthalenes,2
+BM0705,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0706,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0707,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0708,False,False,,1,Organooxygen compounds,1
+BM0709,True,True,Naphthalenes|Phenols,2,Naphthalenes|Phenols,2
+BM0710,False,False,,1,Prenol lipids,1
+BM0711,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0712,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0713,True,True,Benzene and substituted derivatives|Benzopyrans|Naphthalenes|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Naphthalenes|Phenols,4
+BM0714,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0715,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0716,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0717,True,True,Benzene and substituted derivatives|Stilbenes,2,Benzene and substituted derivatives|Stilbenes,2
+BM0718,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0719,True,True,Piperidines,1,Piperidines,1
+BM0720,False,False,,1,Prenol lipids,1
+BM0721,True,True,Benzodioxoles|Diazanaphthalenes|Isoquinolines and derivatives|Phenols|Pyridines and derivatives,5,Benzodioxoles|Diazanaphthalenes|Isoquinolines and derivatives|Phenols|Pyridines and derivatives,5
+BM0722,True,True,Sphingolipids,1,Sphingolipids,1
+BM0723,True,True,Azoles,1,Azoles,1
+BM0724,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0725,True,False,Piperidines,2,Isoquinolines and derivatives|Piperidines,2
+BM0726,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0727,True,True,Benzopyrans|Naphthalenes|Phenols,3,Benzopyrans|Naphthalenes|Phenols,3
+BM0728,True,True,Benzene and substituted derivatives|Glycerolipids|Phenols,3,Benzene and substituted derivatives|Fatty Acyls|Glycerolipids|Phenols,4
+BM0729,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0730,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0731,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0732,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0733,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0734,True,True,Benzopyrans|Pyridines and derivatives|Quinolines and derivatives,3,Benzopyrans|Pyridines and derivatives|Quinolines and derivatives,3
+BM0735,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0736,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0737,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0738,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0739,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0740,True,True,Sphingolipids,1,Sphingolipids,1
+BM0741,False,False,Benzofurans|Benzopyrans|Phenols,4,Benzofurans|Benzopyrans|Carboxylic acids and derivatives|Phenols,4
+BM0742,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0743,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0744,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0745,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols|Purine nucleosides,5
+BM0746,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0747,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0748,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0749,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0750,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0751,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0752,True,True,Benzopyrans|Diazanaphthalenes|Phenols,3,Benzopyrans|Diazanaphthalenes|Phenols,3
+BM0753,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0754,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0755,True,True,Azoles|Indoles and derivatives,2,Azoles|Indoles and derivatives,2
+BM0756,True,True,Azoles|Benzene and substituted derivatives|Phenols,3,Azoles|Benzene and substituted derivatives|Phenols,3
+BM0757,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0758,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4
+BM0759,True,True,Pyridines and derivatives|Quinolines and derivatives|Steroids and steroid derivatives,3,Pyridines and derivatives|Quinolines and derivatives|Steroids and steroid derivatives,3
+BM0760,True,True,Piperidines,1,Piperidines,1
+BM0761,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0762,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4,Benzofurans|Benzopyrans|Coumarins and derivatives|Phenols,4
+BM0763,True,True,Diazanaphthalenes|Pyridines and derivatives,2,Diazanaphthalenes|Pyridines and derivatives,2
+BM0764,True,True,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0765,True,True,Sphingolipids,1,Sphingolipids,1
+BM0766,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0767,True,False,Benzopyrans|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0768,True,True,Benzodioxoles|Isoquinolines and derivatives,2,Benzodioxoles|Isoquinolines and derivatives,2
+BM0769,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0770,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0771,True,True,Azoles|Pyridines and derivatives|Quinolines and derivatives,3,Azoles|Pyridines and derivatives|Quinolines and derivatives,3
+BM0772,False,False,Indoles and derivatives,2,Indoles and derivatives|Prenol lipids,2
+BM0773,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0774,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0775,True,True,Diazanaphthalenes|Isoquinolines and derivatives|Piperidines|Pyridines and derivatives,4,Diazanaphthalenes|Isoquinolines and derivatives|Piperidines|Pyridines and derivatives,4
+BM0776,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0777,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0778,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0779,True,True,Azoles,1,Azoles,1
+BM0780,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,4,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Phenols,5
+BM0781,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0782,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0783,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0784,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0785,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0786,False,False,Piperidines,2,Piperidines|Prenol lipids,2
+BM0787,True,True,Benzene and substituted derivatives|Piperidines,2,Benzene and substituted derivatives|Piperidines,2
+BM0788,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0789,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0790,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0791,True,True,Benzene and substituted derivatives|Stilbenes,2,Benzene and substituted derivatives|Stilbenes,2
+BM0792,False,False,,1,Prenol lipids,1
+BM0793,True,True,Anthracenes|Benzene and substituted derivatives|Naphthalenes,3,Anthracenes|Benzene and substituted derivatives|Naphthalenes|Phenanthrenes and derivatives,4
+BM0794,True,True,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3,Azoles|Benzene and substituted derivatives|Pyridines and derivatives,3
+BM0795,True,True,Piperidines,1,Piperidines,1
+BM0796,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0797,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4
+BM0798,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0799,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0800,True,True,Azoles|Imidazopyrimidines,2,Azoles|Imidazopyrimidines,2
+BM0801,True,True,Benzene and substituted derivatives|Pteridines and derivatives,2,Benzene and substituted derivatives|Pteridines and derivatives,2
+BM0802,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0803,True,True,Benzofurans|Benzopyrans,2,Benzofurans|Benzopyrans,2
+BM0804,True,True,Benzene and substituted derivatives|Indoles and derivatives|Phenols,3,Benzene and substituted derivatives|Indoles and derivatives|Phenols,3
+BM0805,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Organooxygen compounds,2
+BM0806,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0807,True,False,Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives|Quinolines and derivatives,4
+BM0808,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Phenols|Prenol lipids,3
+BM0809,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Organooxygen compounds|Phenols,3
+BM0810,True,True,Diazanaphthalenes|Pteridines and derivatives,2,Diazanaphthalenes|Pteridines and derivatives,2
+BM0811,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0812,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Organic sulfuric acids and derivatives|Phenols",4,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Organic sulfuric acids and derivatives|Phenols",4
+BM0813,True,False,Piperidines|Quinolines and derivatives,3,Naphthalenes|Piperidines|Quinolines and derivatives,3
+BM0814,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Organic sulfuric acids and derivatives,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Organic sulfuric acids and derivatives,4
+BM0815,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0816,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0817,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0818,False,False,Benzene and substituted derivatives,2,Benzene and substituted derivatives|Carboxylic acids and derivatives,2
+BM0819,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0820,True,True,Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives|Quinolines and derivatives,5,Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Pyridines and derivatives|Quinolines and derivatives,5
+BM0821,True,True,Benzene and substituted derivatives|Naphthalenes|Phenylpropanoic acids,3,Benzene and substituted derivatives|Naphthalenes|Phenylpropanoic acids,3
+BM0822,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0823,True,True,Benzodioxoles|Benzofurans,2,Benzodioxoles|Benzofurans,2
+BM0824,True,True,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4,Benzopyrans|Phenols|Pyridines and derivatives|Quinolines and derivatives,4
+BM0825,False,False,Azoles|Benzene and substituted derivatives|Pyridines and derivatives|Quinolines and derivatives,5,Azoles|Benzene and substituted derivatives|Carboxylic acids and derivatives|Pyridines and derivatives|Quinolines and derivatives,5
+BM0826,False,False,Benzene and substituted derivatives|Phenols,3,Benzene and substituted derivatives|Carboxylic acids and derivatives|Phenols,3
+BM0827,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0828,True,True,Piperidines,1,Piperidines,1
+BM0829,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0830,True,True,Azoles,1,Azoles,1
+BM0831,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0832,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0833,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0834,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0835,True,True,Benzene and substituted derivatives|Indoles and derivatives|Pyridines and derivatives,3,Benzene and substituted derivatives|Indoles and derivatives|Pyridines and derivatives,3
+BM0836,False,False,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Prenol lipids,3
+BM0837,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0838,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0839,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0840,True,True,Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,4
+BM0841,True,True,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3
+BM0842,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0843,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0844,True,True,Phenanthrenes and derivatives|Phenols|Steroids and steroid derivatives,3,Phenanthrenes and derivatives|Phenols|Steroids and steroid derivatives,3
+BM0845,True,True,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols,4,Azoles|Benzene and substituted derivatives|Imidazopyrimidines|Phenols,4
+BM0846,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0847,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0848,True,True,Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,4
+BM0849,True,True,Naphthalenes,1,Naphthalenes,1
+BM0850,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0851,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0852,True,True,Naphthalenes|Phenanthrenes and derivatives|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0853,True,True,Azoles,1,Azoles,1
+BM0854,True,True,"Benzene and substituted derivatives|Benzopyrans|Linear 1,3-diarylpropanoids|Phenols",4,"Benzene and substituted derivatives|Benzopyrans|Linear 1,3-diarylpropanoids|Phenols",4
+BM0855,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0856,True,True,Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Piperidines,4,Anthracenes|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Piperidines,5
+BM0857,False,False,,1,Prenol lipids,1
+BM0858,True,True,Sphingolipids,1,Sphingolipids,1
+BM0859,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0860,True,True,Sphingolipids,1,Sphingolipids,1
+BM0861,False,False,Indoles and derivatives|Isoquinolines and derivatives|Pyridines and derivatives,4,Carboxylic acids and derivatives|Indoles and derivatives|Isoquinolines and derivatives|Pyridines and derivatives,4
+BM0862,True,True,Sphingolipids,1,Sphingolipids,1
+BM0863,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0864,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Organic sulfuric acids and derivatives|Phenols,5,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Organic sulfuric acids and derivatives|Phenols,5
+BM0865,True,True,Naphthalenes,1,Naphthalenes,1
+BM0866,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0867,True,True,Isoquinolines and derivatives|Naphthalenes|Phenols,3,Isoquinolines and derivatives|Naphthalenes|Phenols,3
+BM0868,True,True,Sphingolipids,1,Sphingolipids,1
+BM0869,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0870,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0871,True,False,Indoles and derivatives|Piperidines|Quinolines and derivatives,4,Diazanaphthalenes|Indoles and derivatives|Piperidines|Quinolines and derivatives,4
+BM0872,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0873,True,True,Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Piperidines,5,Anthracenes|Benzodioxoles|Isoquinolines and derivatives|Naphthalenes|Phenanthrenes and derivatives|Piperidines,6
+BM0874,True,True,Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,3,Anthracenes|Benzodioxoles|Naphthalenes|Phenanthrenes and derivatives,4
+BM0875,False,False,,1,Organooxygen compounds,1
+BM0876,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0877,True,True,Sphingolipids,1,Sphingolipids,1
+BM0878,True,True,Naphthalenes|Phenols,2,Naphthalenes|Phenols,2
+BM0879,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0880,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2,Benzene and substituted derivatives|Organic sulfuric acids and derivatives,2
+BM0881,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols|Stilbenes,4
+BM0882,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0883,True,True,Naphthalenes|Phenols,2,Naphthalenes|Phenols,2
+BM0884,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0885,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0886,True,True,Anthracenes|Naphthalenes,2,Anthracenes|Naphthalenes|Phenanthrenes and derivatives,3
+BM0887,True,True,Isoquinolines and derivatives|Phenols,2,Isoquinolines and derivatives|Phenols,2
+BM0888,True,True,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3,Benzene and substituted derivatives|Phenols|Pyridines and derivatives,3
+BM0889,True,True,Benzodioxoles,1,Benzodioxoles,1
+BM0890,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0891,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0892,True,True,Indoles and derivatives,1,Indoles and derivatives,1
+BM0893,True,True,Benzene and substituted derivatives|Benzodioxoles|Benzofurans|Stilbenes,4,Benzene and substituted derivatives|Benzodioxoles|Benzofurans|Stilbenes,4
+BM0894,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0895,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0896,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0897,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0898,True,True,Naphthalenes,1,Naphthalenes,1
+BM0899,True,True,Diazanaphthalenes|Quinolines and derivatives,2,Diazanaphthalenes|Quinolines and derivatives,2
+BM0900,True,True,Sphingolipids,1,Sphingolipids,1
+BM0901,True,True,Pyridines and derivatives|Quinolines and derivatives,2,Pyridines and derivatives|Quinolines and derivatives,2
+BM0902,False,False,,1,Organooxygen compounds,1
+BM0903,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0904,True,True,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4,Isoquinolines and derivatives|Naphthalenes|Phenols|Pyridines and derivatives,4
+BM0905,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0906,True,True,Benzopyrans|Phenols,2,Benzopyrans|Phenols,2
+BM0907,True,True,"Benzene and substituted derivatives|Benzopyrans|Linear 1,3-diarylpropanoids|Phenols",4,"Benzene and substituted derivatives|Benzopyrans|Linear 1,3-diarylpropanoids|Phenols",4
+BM0908,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenols,3
+BM0909,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0910,True,True,Glycerolipids,1,Fatty Acyls|Glycerolipids,2
+BM0911,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Pteridines and derivatives,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Pteridines and derivatives,3
+BM0912,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0913,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0914,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0915,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0916,True,True,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives,3,Diazanaphthalenes|Indoles and derivatives|Pyridines and derivatives,3
+BM0917,True,True,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2,Organic sulfuric acids and derivatives|Steroids and steroid derivatives,2
+BM0918,True,True,Naphthalenes,1,Naphthalenes,1
+BM0919,True,True,Benzene and substituted derivatives|Indoles and derivatives|Piperidines,3,Benzene and substituted derivatives|Indoles and derivatives|Piperidines,3
+BM0920,True,True,Benzene and substituted derivatives|Diazanaphthalenes,2,Benzene and substituted derivatives|Diazanaphthalenes,2
+BM0921,True,True,Benzene and substituted derivatives,1,Benzene and substituted derivatives,1
+BM0922,True,True,Benzene and substituted derivatives|Phenols,2,Benzene and substituted derivatives|Phenols,2
+BM0923,True,True,Phenanthrenes and derivatives|Phenols|Piperidines,3,Anthracenes|Phenanthrenes and derivatives|Phenols|Piperidines,4
+BM0924,True,False,,1,Benzene and substituted derivatives,1
+BM0925,False,False,Azoles|Benzene and substituted derivatives,3,Azoles|Benzene and substituted derivatives|Organooxygen compounds,3
+BM0926,True,True,Benzene and substituted derivatives|Benzopyrans|Phenols,3,Benzene and substituted derivatives|Benzopyrans|Phenols,3
+BM0927,False,False,,1,Carboxylic acids and derivatives,1
+BM0928,True,True,Benzene and substituted derivatives|Pyridines and derivatives,2,Benzene and substituted derivatives|Pyridines and derivatives,2
+BM0929,True,True,Piperidines|Pyridines and derivatives|Quinolines and derivatives,3,Piperidines|Pyridines and derivatives|Quinolines and derivatives,3
+BM0930,True,True,Imidazopyrimidines,1,Imidazopyrimidines,1
+BM0931,True,True,Benzene and substituted derivatives|Benzofurans|Phenols,3,Benzene and substituted derivatives|Benzofurans|Phenols,3
+BM0932,True,True,Azoles|Pyridines and derivatives|Quinolines and derivatives,3,Azoles|Pyridines and derivatives|Quinolines and derivatives,3
+BM0933,True,True,Indoles and derivatives|Pyridines and derivatives,2,Indoles and derivatives|Pyridines and derivatives,2
+BM0934,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Phenols,4
+BM0935,True,False,Benzopyrans,2,Benzopyrans|Coumarins and derivatives,2
+BM0936,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids",2
+BM0937,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0938,True,True,Organic sulfuric acids and derivatives,1,Organic sulfuric acids and derivatives,1
+BM0939,True,True,Azoles|Benzene and substituted derivatives,2,Azoles|Benzene and substituted derivatives,2
+BM0940,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0941,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0942,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0943,True,True,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Isoflavonoids|Phenols|Stilbenes,6,Benzene and substituted derivatives|Benzopyrans|Flavonoids|Isoflavonoids|Phenols|Stilbenes,6
+BM0944,False,False,,1,Organooxygen compounds,1
+BM0945,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0946,True,True,Benzofurans|Benzopyrans|Phenols,3,Benzofurans|Benzopyrans|Phenols,3
+BM0947,True,True,Naphthalenes|Pyridines and derivatives,2,Naphthalenes|Pyridines and derivatives,2
+BM0948,True,True,Azoles|Diazanaphthalenes,2,Azoles|Diazanaphthalenes,2
+BM0949,True,True,Benzopyrans|Coumarins and derivatives|Phenols,3,Benzopyrans|Coumarins and derivatives|Phenols,3
+BM0950,True,True,Benzodioxoles|Benzopyrans|Isoflavonoids,3,Benzodioxoles|Benzopyrans|Isoflavonoids,3
+BM0951,False,False,Naphthalenes,2,Naphthalenes|Prenol lipids,2
+BM0952,True,True,Benzene and substituted derivatives|Phenols|Steroids and steroid derivatives,3,Benzene and substituted derivatives|Phenols|Steroids and steroid derivatives,3
+BM0953,True,True,Benzopyrans|Coumarins and derivatives,2,Benzopyrans|Coumarins and derivatives,2
+BM0954,True,True,Indoles and derivatives|Pyridines and derivatives,2,Indoles and derivatives|Pyridines and derivatives,2
+BM0955,True,False,Azoles,2,Azoles|Imidazopyrimidines,2
+BM0956,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0957,True,True,Benzofurans|Benzopyrans|Coumarins and derivatives,3,Benzofurans|Benzopyrans|Coumarins and derivatives,3
+BM0958,False,False,,1,Prenol lipids,1
+BM0959,False,False,,1,Organooxygen compounds,1
+BM0960,True,True,Sphingolipids,1,Sphingolipids,1
+BM0961,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0962,True,True,Anthracenes|Naphthalenes|Phenols,3,Anthracenes|Naphthalenes|Phenanthrenes and derivatives|Phenols,4
+BM0963,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0964,True,True,Anthracenes|Indoles and derivatives|Naphthalenes,3,Anthracenes|Indoles and derivatives|Naphthalenes|Phenanthrenes and derivatives,4
+BM0965,True,True,Pyridines and derivatives,1,Pyridines and derivatives,1
+BM0966,True,True,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3,Benzene and substituted derivatives|Phenols|Phenylpropanoic acids,3
+BM0967,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0968,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0969,True,True,Azoles|Imidazopyrimidines|Pyridines and derivatives,3,Azoles|Imidazopyrimidines|Pyridines and derivatives,3
+BM0970,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0971,True,True,Azoles|Pyridines and derivatives|Quinolines and derivatives,3,Azoles|Pyridines and derivatives|Quinolines and derivatives,3
+BM0972,False,False,,1,Organooxygen compounds,1
+BM0973,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0974,True,True,Piperidines,1,Piperidines,1
+BM0975,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0976,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0977,True,True,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3,"Benzene and substituted derivatives|Linear 1,3-diarylpropanoids|Phenols",3
+BM0978,True,True,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3,Benzene and substituted derivatives|Organic sulfuric acids and derivatives|Phenols,3
+BM0979,True,True,Pteridines and derivatives,1,Pteridines and derivatives,1
+BM0980,False,False,,1,Fatty Acyls|Glycerolipids,2
+BM0981,True,True,Benzene and substituted derivatives|Phenols|Stilbenes,3,Benzene and substituted derivatives|Phenols|Stilbenes,3
+BM0982,True,True,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4,Benzene and substituted derivatives|Benzopyrans|Isoflavonoids|Phenols,4
+BM0983,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0984,True,True,Benzopyrans|Naphthalenes|Phenols,3,Benzopyrans|Naphthalenes|Phenols,3
+BM0985,True,True,Piperidines,1,Piperidines,1
+BM0986,True,True,Benzene and substituted derivatives|Phenylpropanoic acids,2,Benzene and substituted derivatives|Phenylpropanoic acids,2
+BM0987,True,True,Sphingolipids,1,Sphingolipids,1
+BM0988,True,True,Benzene and substituted derivatives|Pyridines and derivatives,2,Benzene and substituted derivatives|Pyridines and derivatives,2
+BM0989,True,True,Diazanaphthalenes,1,Diazanaphthalenes,1
+BM0990,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1
+BM0991,True,True,Azoles|Imidazopyrimidines|Purine nucleosides,3,Azoles|Imidazopyrimidines|Purine nucleosides,3
+BM0992,True,True,Steroids and steroid derivatives,1,Steroids and steroid derivatives,1

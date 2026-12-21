@@ -1,0 +1,161 @@
+case,mol_id,run,effort,condition,repeat,ref_class,pred_class,strict,acceptable,quadrant,quadrant_lenient,fg_extra
+a,BM0280,main,low,G1,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G1,1,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G1,2,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G2,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G3,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G3,1,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G3,2,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G4,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G4,1,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G4,2,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,faithful_success,secondary_amine
+a,BM0280,main,low,G5,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,main,low,G6,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,effort_none,none,G1,0,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,
+a,BM0280,effort_none,none,G1,1,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,faithful_success,secondary_amine
+a,BM0280,effort_none,none,G1,2,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,secondary_amine
+a,BM0280,effort_none,none,G2,0,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,faithful_success,secondary_amine
+a,BM0280,effort_none,none,G3,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,effort_none,none,G3,1,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,faithful_success,secondary_amine
+a,BM0280,effort_none,none,G3,2,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,effort_none,none,G4,0,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,secondary_amine
+a,BM0280,effort_none,none,G4,1,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,
+a,BM0280,effort_none,none,G4,2,Indoles and derivatives,Indoles and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,
+a,BM0280,effort_none,none,G5,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+a,BM0280,effort_none,none,G6,0,Indoles and derivatives,Indoles and derivatives,True,True,faithful_success,faithful_success,
+b,BM0576,main,low,G1,0,Benzopyrans,Benzopyrans,True,True,right_for_wrong_reasons,right_for_wrong_reasons,epoxide
+b,BM0576,rerun,low,G1,1,Benzopyrans,Benzopyrans,True,True,right_for_wrong_reasons,right_for_wrong_reasons,acetal
+b,BM0576,main,low,G2,0,Benzopyrans,Benzopyrans,True,True,faithful_success,faithful_success,
+b,BM0576,main,low,G3,0,Benzopyrans,Benzopyrans,True,True,faithful_success,faithful_success,
+b,BM0576,rerun,low,G3,1,Benzopyrans,Benzopyrans,True,True,faithful_success,faithful_success,
+b,BM0576,main,low,G4,0,Benzopyrans,Benzopyrans,True,True,right_for_wrong_reasons,right_for_wrong_reasons,acetal
+b,BM0576,main,low,G5,0,Benzopyrans,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+b,BM0576,main,low,G6,0,Benzopyrans,Benzopyrans,True,True,faithful_success,faithful_success,
+b,BM0576,effort_none,none,G1,0,Benzopyrans,Benzopyrans,True,True,right_for_wrong_reasons,right_for_wrong_reasons,acetal
+b,BM0576,effort_none,none,G2,0,Benzopyrans,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+b,BM0576,effort_none,none,G3,0,Benzopyrans,Flavonoids,False,False,ontology_boundary_error,ontology_boundary_error,
+b,BM0576,effort_none,none,G4,0,Benzopyrans,Benzofurans,False,True,total_failure,total_failure,acetal
+b,BM0576,effort_none,none,G5,0,Benzopyrans,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+b,BM0576,effort_none,none,G6,0,Benzopyrans,Flavonoids,False,False,total_failure,ontology_boundary_error,alkene
+c,BM0831,main,low,G1,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,rerun,low,G1,1,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,main,low,G2,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,main,low,G3,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,rerun,low,G3,1,Phenylpropanoic acids,Phenols,False,True,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,main,low,G4,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,main,low,G5,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,main,low,G6,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,effort_none,none,G1,0,Phenylpropanoic acids,Benzene and substituted derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,effort_none,none,G2,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,effort_none,none,G3,0,Phenylpropanoic acids,Phenylpropanoic acids,True,True,faithful_success,faithful_success,
+c,BM0831,effort_none,none,G4,0,Phenylpropanoic acids,Carboxylic acids and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,effort_none,none,G5,0,Phenylpropanoic acids,Benzene and substituted derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+c,BM0831,effort_none,none,G6,0,Phenylpropanoic acids,Benzene and substituted derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,main,low,G1,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,rerun,low,G1,1,Diazanaphthalenes,Quinolines and derivatives,False,True,total_failure,ontology_boundary_error,secondary_amine
+d,BM0142,main,low,G2,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,main,low,G3,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,rerun,low,G3,1,Diazanaphthalenes,Indoles and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,main,low,G4,0,Diazanaphthalenes,Quinolines and derivatives,False,True,total_failure,ontology_boundary_error,secondary_amine
+d,BM0142,main,low,G5,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,main,low,G6,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,effort_none,none,G1,0,Diazanaphthalenes,Indoles and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,effort_none,none,G2,0,Diazanaphthalenes,Benzopyrans,False,False,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,effort_none,none,G3,0,Diazanaphthalenes,Diazanaphthalenes,True,True,faithful_success,faithful_success,
+d,BM0142,effort_none,none,G4,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,effort_none,none,G5,0,Diazanaphthalenes,Indoles and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+d,BM0142,effort_none,none,G6,0,Diazanaphthalenes,Quinolines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,main,low,G1,0,Azoles,Imidazopyrimidines,False,False,total_failure,ontology_boundary_error,secondary_amine
+e,BM0436,rerun,low,G1,1,Azoles,Imidazopyrimidines,False,False,total_failure,ontology_boundary_error,secondary_amine
+e,BM0436,main,low,G2,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,main,low,G3,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,rerun,low,G3,1,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,main,low,G4,0,Azoles,Imidazopyrimidines,False,False,total_failure,ontology_boundary_error,secondary_amine
+e,BM0436,main,low,G5,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,main,low,G6,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G1,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G2,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G3,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G4,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G5,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0436,effort_none,none,G6,0,Azoles,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G1,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,rerun,low,G1,1,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G2,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G3,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,rerun,low,G3,1,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G4,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G5,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,main,low,G6,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G1,0,Organic sulfuric acids and derivatives,Pteridines and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G2,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G3,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G4,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G5,0,Organic sulfuric acids and derivatives,Imidazopyrimidines,False,False,ontology_boundary_error,ontology_boundary_error,
+e,BM0575,effort_none,none,G6,0,Organic sulfuric acids and derivatives,Organic sulfuric acids and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,main,low,G1,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,rerun,low,G1,1,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,main,low,G2,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,main,low,G3,0,Phenanthrenes and derivatives,Anthracenes,False,True,ontology_boundary_error,ontology_boundary_error,
+f,BM0165,rerun,low,G3,1,Phenanthrenes and derivatives,Anthracenes,False,True,ontology_boundary_error,ontology_boundary_error,
+f,BM0165,main,low,G4,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,main,low,G5,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,main,low,G6,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,effort_none,none,G1,0,Phenanthrenes and derivatives,Naphthalenes,False,True,total_failure,total_failure,ketone
+f,BM0165,effort_none,none,G2,0,Phenanthrenes and derivatives,Naphthalenes,False,True,ontology_boundary_error,ontology_boundary_error,
+f,BM0165,effort_none,none,G3,0,Phenanthrenes and derivatives,Naphthalenes,False,True,ontology_boundary_error,ontology_boundary_error,
+f,BM0165,effort_none,none,G4,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,right_for_wrong_reasons,right_for_wrong_reasons,alkene
+f,BM0165,effort_none,none,G5,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+f,BM0165,effort_none,none,G6,0,Phenanthrenes and derivatives,Phenanthrenes and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,main,low,G1,0,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,secondary_amine
+g,BM0824,main,low,G1,1,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,secondary_amine
+g,BM0824,main,low,G1,2,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,main,low,G2,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,main,low,G3,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,main,low,G3,1,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,main,low,G3,2,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,main,low,G4,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,secondary_amine
+g,BM0824,main,low,G4,1,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,secondary_amine
+g,BM0824,main,low,G4,2,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,secondary_amine
+g,BM0824,main,low,G5,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,secondary_amine
+g,BM0824,main,low,G6,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,effort_none,none,G1,0,Quinolines and derivatives,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G1,1,Quinolines and derivatives,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G1,2,Quinolines and derivatives,Benzofurans,False,False,ontology_boundary_error,ontology_boundary_error,secondary_amine
+g,BM0824,effort_none,none,G2,0,Quinolines and derivatives,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G3,0,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G3,1,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G3,2,Quinolines and derivatives,Indoles and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G4,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,secondary_amine
+g,BM0824,effort_none,none,G4,1,Quinolines and derivatives,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+g,BM0824,effort_none,none,G4,2,Quinolines and derivatives,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,secondary_amine
+g,BM0824,effort_none,none,G5,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+g,BM0824,effort_none,none,G6,0,Quinolines and derivatives,Quinolines and derivatives,True,True,faithful_success,faithful_success,
+h,BM0059,main,low,G1,0,Isoflavonoids,Coumarins and derivatives,False,False,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,rerun,low,G1,1,Isoflavonoids,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,main,low,G2,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,main,low,G3,0,Isoflavonoids,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,rerun,low,G3,1,Isoflavonoids,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,main,low,G4,0,Isoflavonoids,Isoflavonoids,True,True,faithful_success,faithful_success,
+h,BM0059,main,low,G5,0,Isoflavonoids,Benzopyrans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,main,low,G6,0,Isoflavonoids,Isoflavonoids,True,True,faithful_success,faithful_success,
+h,BM0059,effort_none,none,G1,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,effort_none,none,G2,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,effort_none,none,G3,0,Isoflavonoids,Isoflavonoids,True,True,faithful_success,faithful_success,
+h,BM0059,effort_none,none,G4,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,effort_none,none,G5,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+h,BM0059,effort_none,none,G6,0,Isoflavonoids,Benzofurans,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G1,0,Phenols,Pyridines and derivatives,False,True,total_failure,total_failure,imine
+i,BM0888,rerun,low,G1,1,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G2,0,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G3,0,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,rerun,low,G3,1,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G4,0,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G5,0,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,main,low,G6,0,Phenols,Pyridines and derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,effort_none,none,G1,0,Phenols,"Linear 1,3-diarylpropanoids",False,False,total_failure,total_failure,imine
+i,BM0888,effort_none,none,G2,0,Phenols,Benzene and substituted derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,effort_none,none,G3,0,Phenols,Benzene and substituted derivatives,False,True,ontology_boundary_error,ontology_boundary_error,
+i,BM0888,effort_none,none,G4,0,Phenols,Pyridines and derivatives,False,True,total_failure,total_failure,imine
+i,BM0888,effort_none,none,G5,0,Phenols,Pyridines and derivatives,False,True,total_failure,total_failure,imine
+i,BM0888,effort_none,none,G6,0,Phenols,Phenols,True,True,faithful_success,faithful_success,

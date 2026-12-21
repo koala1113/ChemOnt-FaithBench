@@ -1,0 +1,8 @@
+{
+  "rules_version": "v1",
+  "n_rules": 28,
+  "inputs": {
+    "coconut_pool.parquet": "32f5dafc2c52ee213f7bb528ae2ee8c012730996d85df73f82ea1857bf0aab6b",
+    "hmdb_raw.parquet": "08bf69889cc0a27ab2cb383883dc3d0ad4a8bf153bf9b73fa13c9b5c84abba00"
+  }
+}

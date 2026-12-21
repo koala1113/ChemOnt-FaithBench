@@ -1,0 +1,2 @@
+a,b,metric,n,acc_a,acc_b,rescue,distraction,flip_rate,mcnemar_p,mcnemar_p_holm,change,ci_lo,ci_hi,noise_mols,between,within,excess,excess_lo,excess_hi
+G1,G3,strict,992,0.7348790322580645,0.7338709677419355,69,70,0.14012096774193547,1.0,1.0,-0.0010080645161290322,-0.025201612903225805,0.02217741935483871,0,,,,,
